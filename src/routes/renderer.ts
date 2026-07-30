@@ -24,9 +24,7 @@ app.get('/block/:id', (ctx) => {
   const occlusion = Object.fromEntries(
     Object.entries(blockOcclusionShapeData).filter(([i]) => i.startsWith(id + '[') || i === id),
   )
-  const special = Object.fromEntries(
-    Object.entries(specialBlocksData).filter(([i]) => i.startsWith(id + '[') || i === id),
-  )
+  const special = (specialBlocksData as Partial<Record<string, number[]>>)[id]
   return ctx.json({
     state: blockState,
     liquid: liquidData,
