@@ -7,6 +7,7 @@ import blockOcclusionShapeData from '../data/renderer/block_occlusion_shape.json
 import liquidComputationData from '../data/renderer/block_liquid_computation.json' with { type: 'json' }
 import textureAtlasData from '../data/renderer/atlas.json' with { type: 'json' }
 import specialBlocksData from '../data/renderer/special.json' with { type: 'json' }
+import hardcodedModelData from '../data/renderer/hardcoded_model.json' with { type: 'json' }
 import { serveStatic } from '@hono/node-server/serve-static'
 
 const app = new Hono()
@@ -25,11 +26,15 @@ app.get('/block/:id', (ctx) => {
     Object.entries(blockOcclusionShapeData).filter(([i]) => i.startsWith(id + '[') || i === id),
   )
   const special = (specialBlocksData as Partial<Record<string, number[]>>)[id]
+  let hardcoded = (hardcodedModelData as Partial<Record<string, object | string>>)[id]
+  while (typeof hardcoded === 'string')
+    hardcoded = (hardcodedModelData as Partial<Record<string, object | string>>)[hardcoded]
   return ctx.json({
     state: blockState,
     liquid: liquidData,
     occlusion: occlusion,
     special: special,
+    hardcoded: hardcoded,
   })
 })
 

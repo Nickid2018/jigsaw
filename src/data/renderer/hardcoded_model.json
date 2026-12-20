@@ -1,0 +1,344 @@
+{
+  "air": {},
+  "cave_air": {},
+  "void_air": {},
+  "barrier": {},
+  "light": {},
+  "water": {},
+  "lava": {},
+  "bubble_column": {},
+  "shulker_box": {
+    "vars": {
+      "openness": 0,
+      "rotation_x": [
+        {
+          "when": {
+            "facing": "down"
+          },
+          "value": 180
+        },
+        {
+          "when": {
+            "facing": "up"
+          },
+          "value": 0
+        },
+        {
+          "value": 90
+        }
+      ],
+      "rotation_z": [
+        {
+          "when": {
+            "facing": "north"
+          },
+          "value": 180
+        },
+        {
+          "when": {
+            "facing": "west"
+          },
+          "value": 90
+        },
+        {
+          "when": {
+            "facing": "east"
+          },
+          "value": -90
+        },
+        {
+          "value": 0
+        }
+      ]
+    },
+    "layer": "entity_cutout",
+    "model": {
+      "texSize": [64, 64],
+      "pose": {
+        "seq": [
+          {
+            "offset": [8, 8, 8]
+          },
+          {
+            "scale": { "all": 0.9995 }
+          },
+          {
+            "rotation": [{ "name": "rotation_x" }, 0, 0]
+          },
+          {
+            "rotation": [0, 0, { "name": "rotation_z" }]
+          },
+          {
+            "scale": [1, -1, -1]
+          },
+          {
+            "offset": [0, -16, 0]
+          }
+        ]
+      },
+      "children": {
+        "lid": {
+          "pose": [0, 24, 0],
+          "cubes": [[-8.0, -16.0, -8.0, 16.0, 12.0, 16.0, 0, 0]]
+        },
+        "base": {
+          "pose": [0, 24, 0],
+          "cubes": [[-8.0, -8.0, -8.0, 16.0, 8.0, 16.0, 0, 28]]
+        }
+      }
+    }
+  },
+  "white_shulker_box": "shulker_box",
+  "orange_shulker_box": "shulker_box",
+  "magenta_shulker_box": "shulker_box",
+  "light_blue_shulker_box": "shulker_box",
+  "yellow_shulker_box": "shulker_box",
+  "lime_shulker_box": "shulker_box",
+  "pink_shulker_box": "shulker_box",
+  "gray_shulker_box": "shulker_box",
+  "light_gray_shulker_box": "shulker_box",
+  "cyan_shulker_box": "shulker_box",
+  "purple_shulker_box": "shulker_box",
+  "blue_shulker_box": "shulker_box",
+  "brown_shulker_box": "shulker_box",
+  "green_shulker_box": "shulker_box",
+  "red_shulker_box": "shulker_box",
+  "black_shulker_box": "shulker_box",
+  "chest": {
+    "vars": {
+      "openness": 0,
+      "rotation_y": [
+        {
+          "when": {
+            "facing": "north"
+          },
+          "value": 180
+        },
+        {
+          "when": {
+            "facing": "west"
+          },
+          "value": 90
+        },
+        {
+          "when": {
+            "facing": "east"
+          },
+          "value": -90
+        },
+        {
+          "value": 0
+        }
+      ]
+    },
+    "layer": "entity_cutout_cull",
+    "ops": [ "combine-chest" ],
+    "model": {
+      "texSize": [64, 64],
+      "texIndex": [
+        {
+          "when": {
+            "type": "single"
+          },
+          "value": 0
+        },
+        {
+          "when": {
+            "type": "left"
+          },
+          "value": 1
+        },
+        {
+          "when": {
+            "type": "right"
+          },
+          "value": 2
+        }
+      ],
+      "pose": {
+        "seq": [
+          {
+            "offset": [8, 0, 8]
+          },
+          {
+            "rotation": [0, { "name": "rotation_y" }, 0]
+          },
+          {
+            "offset": [-8, 0, -8]
+          }
+        ]
+      },
+      "children": {
+        "root": [
+          {
+            "when": {
+              "type": "single"
+            },
+            "model": {
+              "pose": {},
+              "children": {
+                "bottom": {
+                  "pose": {},
+                  "cubes": [[1.0, 0.0, 1.0, 14.0, 10.0, 14.0, 0, 19]]
+                },
+                "lid": {
+                  "pose": [0, 9, 1],
+                  "cubes": [[1.0, 0.0, 0.0, 14.0, 5.0, 14.0, 0, 0]]
+                },
+                "lock": {
+                  "pose": [0, 9, 1],
+                  "cubes": [[7.0, -2.0, 14.0, 2.0, 4.0, 1.0, 0, 0]]
+                }
+              }
+            }
+          },
+          {
+            "when": {
+              "type": "left"
+            },
+            "model": {
+              "pose": {},
+              "children": {
+                "bottom": {
+                  "pose": {},
+                  "cubes": [
+                    {
+                      "texCoords": [0, 19],
+                      "origin": [0.0, 0.0, 1.0],
+                      "dim": [15.0, 10.0, 14.0],
+                      "faces": { "exclude": "west" }
+                    }
+                  ]
+                },
+                "lid": {
+                  "pose": [0, 9, 1],
+                  "cubes": [
+                    {
+                      "texCoords": [0, 0],
+                      "origin": [0.0, 0.0, 0.0],
+                      "dim": [15.0, 5.0, 14.0],
+                      "faces": { "exclude": "west" }
+                    }
+                  ]
+                },
+                "lock": {
+                  "pose": [0, 9, 1],
+                  "cubes": [
+                    {
+                      "texCoords": [0, 0],
+                      "origin": [0.0, -2.0, 14.0],
+                      "dim": [1.0, 4.0, 1.0],
+                      "faces": { "exclude": "west" }
+                    }
+                  ]
+                }
+              }
+            }
+          },
+          {
+            "when": {
+              "type": "right"
+            },
+            "model": {
+              "pose": {},
+              "children": {
+                "bottom": {
+                  "pose": {},
+                  "cubes": [
+                    {
+                      "texCoords": [0, 19],
+                      "origin": [1.0, 0.0, 1.0],
+                      "dim": [15.0, 10.0, 14.0],
+                      "faces": { "exclude": "east" }
+                    }
+                  ]
+                },
+                "lid": {
+                  "pose": [0, 9, 1],
+                  "cubes": [
+                    {
+                      "texCoords": [0, 0],
+                      "origin": [1.0, 0.0, 0.0],
+                      "dim": [15.0, 5.0, 14.0],
+                      "faces": { "exclude": "east" }
+                    }
+                  ]
+                },
+                "lock": {
+                  "pose": [0, 9, 1],
+                  "cubes": [
+                    {
+                      "texCoords": [0, 0],
+                      "origin": [15.0, -2.0, 14.0],
+                      "dim": [1.0, 4.0, 1.0],
+                      "faces": { "exclude": "east" }
+                    }
+                  ]
+                }
+              }
+            }
+          }
+        ]
+      }
+    }
+  },
+  "ender_chest": {
+    "vars": {
+      "openness": 0,
+      "rotation_y": [
+        {
+          "when": {
+            "facing": "north"
+          },
+          "value": 180
+        },
+        {
+          "when": {
+            "facing": "west"
+          },
+          "value": 90
+        },
+        {
+          "when": {
+            "facing": "east"
+          },
+          "value": -90
+        },
+        {
+          "value": 0
+        }
+      ]
+    },
+    "layer": "entity_cutout_cull",
+    "model": {
+      "texSize": [64, 64],
+      "pose": {
+        "seq": [
+          {
+            "offset": [8, 0, 8]
+          },
+          {
+            "rotation": [0, { "name": "rotation_y" }, 0]
+          },
+          {
+            "offset": [-8, 0, -8]
+          }
+        ]
+      },
+      "children": {
+        "bottom": {
+          "pose": {},
+          "cubes": [[1.0, 0.0, 1.0, 14.0, 10.0, 14.0, 0, 19]]
+        },
+        "lid": {
+          "pose": [0, 9, 1],
+          "cubes": [[1.0, 0.0, 0.0, 14.0, 5.0, 14.0, 0, 0]]
+        },
+        "lock": {
+          "pose": [0, 9, 1],
+          "cubes": [[7.0, -2.0, 14.0, 2.0, 4.0, 1.0, 0, 0]]
+        }
+      }
+    }
+  }
+}
