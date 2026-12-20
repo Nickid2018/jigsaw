@@ -1,282 +1,282 @@
 {
   "bell": [
-    150
+    1980
   ],
   "black_banner": [
-    684
+    497
   ],
   "black_shulker_box": [
-    652
+    1008
   ],
   "black_wall_banner": [
-    684
+    497
   ],
   "blue_banner": [
-    684
+    497
   ],
   "blue_shulker_box": [
-    181
+    349
   ],
   "blue_wall_banner": [
-    684
+    497
   ],
   "brown_banner": [
-    684
+    497
   ],
   "brown_shulker_box": [
-    500
+    77
   ],
   "brown_wall_banner": [
-    684
+    497
   ],
   "chest": [
-    745,
-    591,
-    409
+    1359,
+    419,
+    1717
   ],
   "conduit": [
-    514,
-    1658,
-    912,
-    332,
-    235,
-    256
+    286,
+    330,
+    1063,
+    87,
+    327,
+    165
   ],
   "copper_chest": [
-    645,
-    1362,
-    535
+    1580,
+    778,
+    855
   ],
   "creeper_head": [
-    1319
+    540
   ],
   "creeper_wall_head": [
-    1319
+    540
   ],
   "cyan_banner": [
-    684
+    497
   ],
   "cyan_shulker_box": [
-    545
+    514
   ],
   "cyan_wall_banner": [
-    684
+    497
   ],
   "decorated_pot": [
-    534,
-    695
+    1813,
+    1113
   ],
   "dragon_head": [
-    465
+    939
   ],
   "dragon_wall_head": [
-    465
+    939
   ],
   "enchanting_table": [
-    1937
+    1552
   ],
   "end_gateway": [
-    1895,
-    594
+    116,
+    1944
   ],
   "end_portal": [
-    1895,
-    594
+    116,
+    1944
   ],
   "ender_chest": [
-    1555
+    1019
   ],
   "exposed_copper_chest": [
-    1938,
-    196,
-    1707
+    544,
+    1242,
+    1016
   ],
   "gray_banner": [
-    684
+    497
   ],
   "gray_shulker_box": [
-    1905
+    859
   ],
   "gray_wall_banner": [
-    684
+    497
   ],
   "green_banner": [
-    684
+    497
   ],
   "green_shulker_box": [
-    1432
+    670
   ],
   "green_wall_banner": [
-    684
+    497
   ],
   "lava": [
-    31,
-    1301
+    701,
+    59
   ],
   "lectern": [
-    1937
+    1552
   ],
   "light_blue_banner": [
-    684
+    497
   ],
   "light_blue_shulker_box": [
-    606
+    1347
   ],
   "light_blue_wall_banner": [
-    684
+    497
   ],
   "light_gray_banner": [
-    684
+    497
   ],
   "light_gray_shulker_box": [
-    770
+    1607
   ],
   "light_gray_wall_banner": [
-    684
+    497
   ],
   "lime_banner": [
-    684
+    497
   ],
   "lime_shulker_box": [
-    1187
+    747
   ],
   "lime_wall_banner": [
-    684
+    497
   ],
   "magenta_banner": [
-    684
+    497
   ],
   "magenta_shulker_box": [
-    254
+    1629
   ],
   "magenta_wall_banner": [
-    684
+    497
   ],
   "orange_banner": [
-    684
+    497
   ],
   "orange_shulker_box": [
-    1667
+    541
   ],
   "orange_wall_banner": [
-    684
+    497
   ],
   "oxidized_copper_chest": [
-    1678,
-    837,
-    86
+    1105,
+    1600,
+    1243
   ],
   "piglin_head": [
-    1059
+    1568
   ],
   "piglin_wall_head": [
-    1059
+    1568
   ],
   "pink_banner": [
-    684
+    497
   ],
   "pink_shulker_box": [
-    1800
+    935
   ],
   "pink_wall_banner": [
-    684
+    497
   ],
   "player_head": [
-    4
+    611
   ],
   "player_wall_head": [
-    4
+    611
   ],
   "purple_banner": [
-    684
+    497
   ],
   "purple_shulker_box": [
-    629
+    902
   ],
   "purple_wall_banner": [
-    684
+    497
   ],
   "red_banner": [
-    684
+    497
   ],
   "red_shulker_box": [
-    838
+    1701
   ],
   "red_wall_banner": [
-    684
+    497
   ],
   "shulker_box": [
-    378
+    1316
   ],
   "skeleton_skull": [
-    1509
+    620
   ],
   "skeleton_wall_skull": [
-    1509
+    620
   ],
   "trapped_chest": [
-    569,
-    1558,
-    961
+    1493,
+    1360,
+    233
   ],
   "water": [
-    1723,
-    1231,
-    1499
+    188,
+    238,
+    1338
   ],
   "waxed_copper_chest": [
-    645,
-    1362,
-    535
+    1580,
+    778,
+    855
   ],
   "waxed_exposed_copper_chest": [
-    1938,
-    196,
-    1707
+    544,
+    1242,
+    1016
   ],
   "waxed_oxidized_copper_chest ": [
-    1678,
-    837,
-    86
+    1105,
+    1600,
+    1243
   ],
   "waxed_weathered_copper_chest": [
-    1273,
-    286,
-    1029
+    1762,
+    1631,
+    852
   ],
   "weathered_copper_chest": [
-    1273,
-    286,
-    1029
+    1762,
+    1631,
+    852
   ],
   "white_banner": [
-    684
+    497
   ],
   "white_shulker_box": [
-    1557
+    994
   ],
   "white_wall_banner": [
-    684
+    497
   ],
   "wither_skeleton_skull": [
-    508
+    442
   ],
-  "wither_skeleton_wall_skull": [
-    508
+  "wither_wall_skeleton_skull": [
+    442
   ],
   "yellow_banner": [
-    684
+    497
   ],
   "yellow_shulker_box": [
-    1459
+    1583
   ],
   "yellow_wall_banner": [
-    684
+    497
   ],
   "zombie_head": [
-    497
+    910
   ],
   "zombie_wall_head": [
-    497
+    910
   ]
 }
