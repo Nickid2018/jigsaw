@@ -118,13 +118,13 @@
           "when": {
             "facing": "west"
           },
-          "value": 90
+          "value": -90
         },
         {
           "when": {
             "facing": "east"
           },
-          "value": -90
+          "value": 90
         },
         {
           "value": 0
@@ -296,13 +296,13 @@
           "when": {
             "facing": "west"
           },
-          "value": 90
+          "value": -90
         },
         {
           "when": {
             "facing": "east"
           },
-          "value": -90
+          "value": 90
         },
         {
           "value": 0
@@ -337,6 +337,2593 @@
         "lock": {
           "pose": [0, 9, 1],
           "cubes": [[7.0, -2.0, 14.0, 2.0, 4.0, 1.0, 0, 0]]
+        }
+      }
+    }
+  },
+  "trapped_chest": "ender_chest",
+  "copper_chest":  "chest",
+  "exposed_copper_chest": "chest",
+  "weathered_copper_chest":  "chest",
+  "oxidized_copper_chest": "chest",
+  "waxed_copper_chest":  "chest",
+  "waxed_exposed_copper_chest": "chest",
+  "waxed_weathered_copper_chest":  "chest",
+  "waxed_oxidized_copper_chest": "chest",
+  "enchanting_table": {
+    "mode": "model",
+    "vars": {
+      "neg_y_rot": 0,
+      "openness": 0
+    },
+    "layer": "entity_solid",
+    "model": {
+      "texSize": [64, 32],
+      "pose": {
+        "seq": [
+          {
+            "offset": [8, 12, 8]
+          },
+          {
+            "__comment": "y += 0.1 + sin(time * 0.1) * 0.01"
+          },
+          {
+            "rotation": [0, { "name": "neg_y_rot" }, 0]
+          },
+          {
+            "rotation": [0, 0, 80]
+          }
+        ]
+      },
+      "children": {
+        "left_lid": {
+          "pose": {
+            "offset": [0, 0, -1],
+            "rotation": [0, 180, 0]
+          },
+          "cubes": [[-6.0, -5.0, -0.005, 6.0, 10.0, 0.005, 0, 0]]
+        },
+        "right_lid": {
+          "pose": {
+            "offset": [0, 0, 1]
+          },
+          "cubes": [[0.0, -5.0, -0.005, 6.0, 10.0, 0.005, 16, 0]]
+        },
+        "seem": {
+          "pose": {
+            "rotation": [0, 90, 0]
+          },
+          "cubes": [[-1.0, -5.0, 0.0, 2.0, 10.0, 0.005, 12, 0]]
+        },
+        "left_pages": {
+          "pose": {},
+          "cubes": [[0.0, -4.0, -0.99, 5.0, 8.0, 1.0, 0, 10]]
+        },
+        "right_pages": {
+          "pose": {},
+          "cubes": [[0.0, -4.0, -0.01, 5.0, 8.0, 1.0, 12, 10]]
+        },
+        "flip_page1": {
+          "pose": {},
+          "cubes": [[0.0, -4.0, 0.0, 5.0, 8.0, 0.005, 24, 10]]
+        },
+        "flip_page2": {
+          "pose": {},
+          "cubes": [[0.0, -4.0, 0.0, 5.0, 8.0, 0.005, 24, 10]]
+        }
+      }
+    }
+  },
+  "lectern": {
+    "mode": "model",
+    "vars": {
+      "no_book": [
+        {
+          "when": {
+            "has_book": "true"
+          },
+          "value": 0
+        },
+        {
+          "value": 1
+        }
+      ],
+      "y_rot": [
+        {
+          "when": {
+            "facing": "north"
+          },
+          "value": 90
+        },
+        {
+          "when": {
+            "facing": "west"
+          },
+          "value": 180
+        },
+        {
+          "when": {
+            "facing": "east"
+          },
+          "value": 0
+        },
+        {
+          "value": -90
+        }
+      ]
+    },
+    "layer": "entity_solid",
+    "model": {
+      "texSize": [64, 32],
+      "pose": {
+        "seq": [
+          {
+            "offset": [8, 17, 8],
+            "shouldSkip": "no_book"
+          },
+          {
+            "rotation": [0, { "name": "y_rot" }, 0]
+          },
+          {
+            "rotation": [0, 0, 67.5]
+          },
+          {
+            "offset": [0, -1, 0]
+          }
+        ]
+      },
+      "children": {
+        "left_lid": {
+          "pose": {
+            "offset": [0, 0, -1],
+            "rotation": [0, 265.9437, 0]
+          },
+          "cubes": [[-6.0, -5.0, -0.005, 6.0, 10.0, 0.005, 0, 0]]
+        },
+        "right_lid": {
+          "pose": {
+            "offset": [0, 0, 1],
+            "rotation": [0, -85.9437, 0]
+          },
+          "cubes": [[0.0, -5.0, -0.005, 6.0, 10.0, 0.005, 16, 0]]
+        },
+        "seem": {
+          "pose": {
+            "rotation": [0, 90, 0]
+          },
+          "cubes": [[-1.0, -5.0, 0.0, 2.0, 10.0, 0.005, 12, 0]]
+        },
+        "left_pages": {
+          "pose": {
+            "rotation": [0, 85.9437, 0],
+            "offset": [0.9974949866040544, 0, 0]
+          },
+          "cubes": [[0.0, -4.0, -0.99, 5.0, 8.0, 1.0, 0, 10]]
+        },
+        "right_pages": {
+          "pose": {
+            "rotation": [0, -85.9437, 0],
+            "offset": [0.9974949866040544, 0, 0]
+          },
+          "cubes": [[0.0, -4.0, -0.01, 5.0, 8.0, 1.0, 12, 10]]
+        },
+        "flip_page1": {
+          "pose": {
+            "rotation": [0, 68.7549, 0],
+            "offset": [0.9974949866040544, 0, 0]
+          },
+          "cubes": [[0.0, -4.0, 0.0, 5.0, 8.0, 0.005, 24, 10]]
+        },
+        "flip_page2": {
+          "pose": {
+            "rotation": [0, -68.7549, 0],
+            "offset": [0.9974949866040544, 0, 0]
+          },
+          "cubes": [[0.0, -4.0, 0.0, 5.0, 8.0, 0.005, 24, 10]]
+        }
+      }
+    }
+  },
+  "skeleton_skull": {
+    "vars": {
+      "y_rot": [
+        { "when": { "rotation": "0" }, "value": 0 },
+        { "when": { "rotation": "1" }, "value": -22.5 },
+        { "when": { "rotation": "2" }, "value": -45 },
+        { "when": { "rotation": "3" }, "value": -67.5 },
+        { "when": { "rotation": "4" }, "value": -90 },
+        { "when": { "rotation": "5" }, "value": -112.5 },
+        { "when": { "rotation": "6" }, "value": -135 },
+        { "when": { "rotation": "7" }, "value": -167.5 },
+        { "when": { "rotation": "8" }, "value": -180 },
+        { "when": { "rotation": "9" }, "value": 167.5 },
+        { "when": { "rotation": "10" }, "value": 135 },
+        { "when": { "rotation": "11" }, "value": 112.5 },
+        { "when": { "rotation": "12" }, "value": 90 },
+        { "when": { "rotation": "13" }, "value": 67.5 },
+        { "when": { "rotation": "14" }, "value": 45 },
+        { "when": { "rotation": "15" }, "value": 22.5 }
+      ]
+    },
+    "layer": "entity_translucent",
+    "model": {
+      "texSize": [64, 32],
+      "pose": {
+        "seq": [
+          {
+            "offset": [8, 0, 8]
+          },
+          {
+            "rotation": [0, { "name": "y_rot" }, 0]
+          },
+          {
+            "scale": [-1, -1, 1]
+          }
+        ]
+      },
+      "children": {
+        "head": {
+          "pose": {},
+          "cubes": [[-4.0, -8.0, -4.0, 8.0, 8.0, 8.0, 0, 0]]
+        }
+      }
+    }
+  },
+  "wither_skeleton_skull": "skeleton_skull",
+  "creeper_head": "skeleton_skull",
+  "zombie_head": {
+    "vars": {
+      "y_rot": [
+        { "when": { "rotation": "0" }, "value": 0 },
+        { "when": { "rotation": "1" }, "value": -22.5 },
+        { "when": { "rotation": "2" }, "value": -45 },
+        { "when": { "rotation": "3" }, "value": -67.5 },
+        { "when": { "rotation": "4" }, "value": -90 },
+        { "when": { "rotation": "5" }, "value": -112.5 },
+        { "when": { "rotation": "6" }, "value": -135 },
+        { "when": { "rotation": "7" }, "value": -167.5 },
+        { "when": { "rotation": "8" }, "value": -180 },
+        { "when": { "rotation": "9" }, "value": 167.5 },
+        { "when": { "rotation": "10" }, "value": 135 },
+        { "when": { "rotation": "11" }, "value": 112.5 },
+        { "when": { "rotation": "12" }, "value": 90 },
+        { "when": { "rotation": "13" }, "value": 67.5 },
+        { "when": { "rotation": "14" }, "value": 45 },
+        { "when": { "rotation": "15" }, "value": 22.5 }
+      ]
+    },
+    "layer": "entity_translucent",
+    "model": {
+      "texSize": [64, 64],
+      "pose": {
+        "seq": [
+          {
+            "offset": [8, 0, 8]
+          },
+          {
+            "rotation": [0, { "name": "y_rot" }, 0]
+          },
+          {
+            "scale": [-1, -1, 1]
+          }
+        ]
+      },
+      "children": {
+        "head": {
+          "pose": {},
+          "cubes": [[-4.0, -8.0, -4.0, 8.0, 8.0, 8.0, 0, 0]],
+          "children": {
+            "hat": {
+              "pose": {},
+              "cubes": [
+                {
+                  "texCoords": [32, 0],
+                  "origin": [-4.0, -8.0, -4.0],
+                  "dim": [8.0, 8.0, 8.0],
+                  "grow": [0.25, 0.25, 0.25]
+                }
+              ]
+            }
+          }
+        }
+      }
+    }
+  },
+  "dragon_head": {
+    "vars": {
+      "y_rot": [
+        { "when": { "rotation": "0" }, "value": 0 },
+        { "when": { "rotation": "1" }, "value": -22.5 },
+        { "when": { "rotation": "2" }, "value": -45 },
+        { "when": { "rotation": "3" }, "value": -67.5 },
+        { "when": { "rotation": "4" }, "value": -90 },
+        { "when": { "rotation": "5" }, "value": -112.5 },
+        { "when": { "rotation": "6" }, "value": -135 },
+        { "when": { "rotation": "7" }, "value": -167.5 },
+        { "when": { "rotation": "8" }, "value": -180 },
+        { "when": { "rotation": "9" }, "value": 167.5 },
+        { "when": { "rotation": "10" }, "value": 135 },
+        { "when": { "rotation": "11" }, "value": 112.5 },
+        { "when": { "rotation": "12" }, "value": 90 },
+        { "when": { "rotation": "13" }, "value": 67.5 },
+        { "when": { "rotation": "14" }, "value": 45 },
+        { "when": { "rotation": "15" }, "value": 22.5 }
+      ],
+      "x_rot": 11.4592
+    },
+    "layer": "entity_translucent",
+    "model": {
+      "texSize": [256, 256],
+      "pose": {
+        "seq": [
+          {
+            "offset": [8, 0, 8]
+          },
+          {
+            "rotation": [0, { "name": "y_rot" }, 0]
+          },
+          {
+            "scale": [-1, -1, 1]
+          }
+        ]
+      },
+      "children": {
+        "head": {
+          "pose": {
+            "offset": [0.0, -7.986666, 0.0],
+            "scale": [0.75, 0.75, 0.75]
+          },
+          "cubes": [
+            [-6.0, -1.0, -24.0, 12, 5, 16, 176, 44],
+            [-8.0, -8.0, -10.0, 16, 16, 16, 112, 30],
+            {
+              "texCoords": [0, 0],
+              "origin": [-5.0, -12.0, -4.0],
+              "dim": [2, 4, 6],
+              "mirror": true
+            },
+            {
+              "texCoords": [112, 0],
+              "origin": [-5.0, -3.0, -22.0],
+              "dim": [2, 2, 4],
+              "mirror": true
+            },
+            [3.0, -12.0, -4.0, 2, 4, 6, 0, 0],
+            [3.0, -3.0, -22.0, 2, 2, 4, 112, 0]
+          ],
+          "children": {
+            "jaw": {
+              "pose": {
+                "offset": [0.0, 4.0, -8.0],
+                "rotation": [{ "name": "x_rot" }, 0, 0]
+              },
+              "cubes": [[-6.0, 0.0, -16.0, 12.0, 4.0, 16.0, 176, 65]]
+            }
+          }
+        }
+      }
+    }
+  },
+  "piglin_head": {
+    "vars": {
+      "y_rot": [
+        { "when": { "rotation": "0" }, "value": 0 },
+        { "when": { "rotation": "1" }, "value": -22.5 },
+        { "when": { "rotation": "2" }, "value": -45 },
+        { "when": { "rotation": "3" }, "value": -67.5 },
+        { "when": { "rotation": "4" }, "value": -90 },
+        { "when": { "rotation": "5" }, "value": -112.5 },
+        { "when": { "rotation": "6" }, "value": -135 },
+        { "when": { "rotation": "7" }, "value": -167.5 },
+        { "when": { "rotation": "8" }, "value": -180 },
+        { "when": { "rotation": "9" }, "value": 167.5 },
+        { "when": { "rotation": "10" }, "value": 135 },
+        { "when": { "rotation": "11" }, "value": 112.5 },
+        { "when": { "rotation": "12" }, "value": 90 },
+        { "when": { "rotation": "13" }, "value": 67.5 },
+        { "when": { "rotation": "14" }, "value": 45 },
+        { "when": { "rotation": "15" }, "value": 22.5 }
+      ]
+    },
+    "layer": "entity_translucent",
+    "model": {
+      "texSize": [64, 64],
+      "pose": {
+        "seq": [
+          {
+            "offset": [8, 0, 8]
+          },
+          {
+            "rotation": [0, { "name": "y_rot" }, 0]
+          },
+          {
+            "scale": [-1, -1, 1]
+          }
+        ]
+      },
+      "children": {
+        "head": {
+          "pose": {},
+          "cubes": [
+            [-5.0, -8.0, -4.0, 10.0, 8.0, 8.0, 0, 0],
+            [-2.0, -4.0, -5.0, 4.0, 4.0, 1.0, 31, 1],
+            [2.0, -2.0, -5.0, 1.0, 2.0, 1.0, 2, 4],
+            [-3.0, -2.0, -5.0, 1.0, 2.0, 1.0, 2, 0]
+          ],
+          "children": {
+            "left_ear": {
+              "pose": {
+                "offset": [4.5, -6.0, 0.0],
+                "rotation": [0, 0, -30]
+              },
+              "cubes": [[0.0, 0.0, -2.0, 1.0, 5.0, 4.0, 51, 6]]
+            },
+            "right_ear": {
+              "pose": {
+                "offset": [-4.5, -6.0, 0.0],
+                "rotation": [0, 0, 30]
+              },
+              "cubes": [[-1.0, 0.0, -2.0, 1.0, 5.0, 4.0, 39, 6]]
+            }
+          }
+        }
+      }
+    }
+  },
+  "skeleton_wall_skull": {
+    "vars": {
+      "translate_x": [
+        { "when": { "facing": "west" }, "value": 4 },
+        { "when": { "facing": "east" }, "value": 12 },
+        { "value":  8 }
+      ],
+      "translate_z": [
+        { "when": { "facing": "north" }, "value": 12 },
+        { "when": { "facing": "south" }, "value": 4 },
+        { "value":  8 }
+      ],
+      "y_rot": [
+        { "when": { "facing": "west" }, "value": -90 },
+        { "when": { "facing": "east" }, "value": 90 },
+        { "when": { "facing": "north" }, "value": 0 },
+        { "when": { "facing": "south" }, "value": 180 }
+      ]
+    },
+    "layer": "entity_translucent",
+    "model": {
+      "texSize": [64, 32],
+      "pose": {
+        "seq": [
+          {
+            "offset": [{ "name": "translate_x" }, 0.25, { "name": "translate_z" }]
+          },
+          {
+            "rotation": [0, { "name": "y_rot" }, 0]
+          },
+          {
+            "scale": [-1, -1, 1]
+          }
+        ]
+      },
+      "children": {
+        "head": {
+          "pose": {},
+          "cubes": [[-4.0, -8.0, -4.0, 8.0, 8.0, 8.0, 0, 0]]
+        }
+      }
+    }
+  },
+  "wither_skeleton_wall_skull": "skeleton_wall_skull",
+  "creeper_wall_head": "skeleton_wall_skull",
+  "zombie_wall_head": {
+    "vars": {
+      "translate_x": [
+        { "when": { "facing": "west" }, "value": 4 },
+        { "when": { "facing": "east" }, "value": 12 },
+        { "value":  8 }
+      ],
+      "translate_z": [
+        { "when": { "facing": "north" }, "value": 12 },
+        { "when": { "facing": "south" }, "value": 4 },
+        { "value":  8 }
+      ],
+      "y_rot": [
+        { "when": { "facing": "west" }, "value": -90 },
+        { "when": { "facing": "east" }, "value": 90 },
+        { "when": { "facing": "north" }, "value": 0 },
+        { "when": { "facing": "south" }, "value": 180 }
+      ]
+    },
+    "layer": "entity_translucent",
+    "model": {
+      "texSize": [64, 64],
+      "pose": {
+        "seq": [
+          {
+            "offset": [{ "name": "translate_x" }, 0.25, { "name": "translate_z" }]
+          },
+          {
+            "rotation": [0, { "name": "y_rot" }, 0]
+          },
+          {
+            "scale": [-1, -1, 1]
+          }
+        ]
+      },
+      "children": {
+        "head": {
+          "pose": {},
+          "cubes": [[-4.0, -8.0, -4.0, 8.0, 8.0, 8.0, 0, 0]],
+          "children": {
+            "hat": {
+              "pose": {},
+              "cubes": [
+                {
+                  "texCoords": [32, 0],
+                  "origin": [-4.0, -8.0, -4.0],
+                  "dim": [8.0, 8.0, 8.0],
+                  "grow": [0.25, 0.25, 0.25]
+                }
+              ]
+            }
+          }
+        }
+      }
+    }
+  },
+  "dragon_wall_head": {
+    "vars": {
+      "translate_x": [
+        { "when": { "facing": "west" }, "value": 4 },
+        { "when": { "facing": "east" }, "value": 12 },
+        { "value":  8 }
+      ],
+      "translate_z": [
+        { "when": { "facing": "north" }, "value": 12 },
+        { "when": { "facing": "south" }, "value": 4 },
+        { "value":  8 }
+      ],
+      "y_rot": [
+        { "when": { "facing": "west" }, "value": -90 },
+        { "when": { "facing": "east" }, "value": 90 },
+        { "when": { "facing": "north" }, "value": 0 },
+        { "when": { "facing": "south" }, "value": 180 }
+      ],
+      "x_rot": 11.4592
+    },
+    "layer": "entity_translucent",
+    "model": {
+      "texSize": [256, 256],
+      "pose": {
+        "seq": [
+          {
+            "offset": [{ "name": "translate_x" }, 0.25, { "name": "translate_z" }]
+          },
+          {
+            "rotation": [0, { "name": "y_rot" }, 0]
+          },
+          {
+            "scale": [-1, -1, 1]
+          }
+        ]
+      },
+      "children": {
+        "head": {
+          "pose": {
+            "offset": [0.0, -7.986666, 0.0],
+            "scale": [0.75, 0.75, 0.75]
+          },
+          "cubes": [
+            [-6.0, -1.0, -24.0, 12, 5, 16, 176, 44],
+            [-8.0, -8.0, -10.0, 16, 16, 16, 112, 30],
+            {
+              "texCoords": [0, 0],
+              "origin": [-5.0, -12.0, -4.0],
+              "dim": [2, 4, 6],
+              "mirror": true
+            },
+            {
+              "texCoords": [112, 0],
+              "origin": [-5.0, -3.0, -22.0],
+              "dim": [2, 2, 4],
+              "mirror": true
+            },
+            [3.0, -12.0, -4.0, 2, 4, 6, 0, 0],
+            [3.0, -3.0, -22.0, 2, 2, 4, 112, 0]
+          ],
+          "children": {
+            "jaw": {
+              "pose": {
+                "offset": [0.0, 4.0, -8.0],
+                "rotation": [{ "name": "x_rot" }, 0, 0]
+              },
+              "cubes": [[-6.0, 0.0, -16.0, 12.0, 4.0, 16.0, 176, 65]]
+            }
+          }
+        }
+      }
+    }
+  },
+  "piglin_wall_head": {
+    "vars": {
+      "translate_x": [
+        { "when": { "facing": "west" }, "value": 4 },
+        { "when": { "facing": "east" }, "value": 12 },
+        { "value":  8 }
+      ],
+      "translate_z": [
+        { "when": { "facing": "north" }, "value": 12 },
+        { "when": { "facing": "south" }, "value": 4 },
+        { "value":  8 }
+      ],
+      "y_rot": [
+        { "when": { "facing": "west" }, "value": -90 },
+        { "when": { "facing": "east" }, "value": 90 },
+        { "when": { "facing": "north" }, "value": 0 },
+        { "when": { "facing": "south" }, "value": 180 }
+      ]
+    },
+    "layer": "entity_translucent",
+    "model": {
+      "texSize": [64, 64],
+      "pose": {
+        "seq": [
+          {
+            "offset": [{ "name": "translate_x" }, 0.25, { "name": "translate_z" }]
+          },
+          {
+            "rotation": [0, { "name": "y_rot" }, 0]
+          },
+          {
+            "scale": [-1, -1, 1]
+          }
+        ]
+      },
+      "children": {
+        "head": {
+          "pose": {},
+          "cubes": [
+            [-5.0, -8.0, -4.0, 10.0, 8.0, 8.0, 0, 0],
+            [-2.0, -4.0, -5.0, 4.0, 4.0, 1.0, 31, 1],
+            [2.0, -2.0, -5.0, 1.0, 2.0, 1.0, 2, 4],
+            [-3.0, -2.0, -5.0, 1.0, 2.0, 1.0, 2, 0]
+          ],
+          "children": {
+            "left_ear": {
+              "pose": {
+                "offset": [4.5, -6.0, 0.0],
+                "rotation": [0, 0, -30]
+              },
+              "cubes": [[0.0, 0.0, -2.0, 1.0, 5.0, 4.0, 51, 6]]
+            },
+            "right_ear": {
+              "pose": {
+                "offset": [-4.5, -6.0, 0.0],
+                "rotation": [0, 0, 30]
+              },
+              "cubes": [[-1.0, 0.0, -2.0, 1.0, 5.0, 4.0, 39, 6]]
+            }
+          }
+        }
+      }
+    }
+  },
+  "white_banner": {
+    "vars": {
+      "y_rot": [
+        { "when": { "rotation": "0" }, "value": 0 },
+        { "when": { "rotation": "1" }, "value": -22.5 },
+        { "when": { "rotation": "2" }, "value": -45 },
+        { "when": { "rotation": "3" }, "value": -67.5 },
+        { "when": { "rotation": "4" }, "value": -90 },
+        { "when": { "rotation": "5" }, "value": -112.5 },
+        { "when": { "rotation": "6" }, "value": -135 },
+        { "when": { "rotation": "7" }, "value": -167.5 },
+        { "when": { "rotation": "8" }, "value": -180 },
+        { "when": { "rotation": "9" }, "value": 167.5 },
+        { "when": { "rotation": "10" }, "value": 135 },
+        { "when": { "rotation": "11" }, "value": 112.5 },
+        { "when": { "rotation": "12" }, "value": 90 },
+        { "when": { "rotation": "13" }, "value": 67.5 },
+        { "when": { "rotation": "14" }, "value": 45 },
+        { "when": { "rotation": "15" }, "value": 22.5 }
+      ],
+      "x_rot": -0.45
+    },
+    "layer": "entity_solid",
+    "model": {
+      "texSize": [64, 64],
+      "pose": {
+        "seq": [
+          {
+            "offset": [8, 0, 8]
+          },
+          {
+            "rotation": [0, { "name": "y_rot" }, 0]
+          },
+          {
+            "scale": [0.6666667, -0.6666667, -0.6666667]
+          }
+        ]
+      },
+      "children": {
+        "model": {
+          "pose": {},
+          "children": {
+            "pole": {
+              "pose": {},
+              "cubes": [[-1.0, -42.0, -1.0, 2.0, 42.0, 2.0, 44, 0]]
+            },
+            "bar": {
+              "pose": {},
+              "cubes": [[-10.0, -44.0, -1.0, 20.0, 2.0, 2.0, 0, 42]]
+            }
+          }
+        },
+        "flag": {
+          "pose": {},
+          "children": {
+            "flag": {
+              "pose": {
+                "rotation": [{ "name": "x_rot" }, 0, 0],
+                "offset": [0, -44, 0],
+                "tint": [249, 255, 254]
+              },
+              "cubes": [[-10.0, 0.0, -2.0, 20.0, 40.0, 1.0, 0, 0]]
+            }
+          }
+        }
+      }
+    }
+  },
+  "orange_banner": {
+    "vars": {
+      "y_rot": [
+        { "when": { "rotation": "0" }, "value": 0 },
+        { "when": { "rotation": "1" }, "value": -22.5 },
+        { "when": { "rotation": "2" }, "value": -45 },
+        { "when": { "rotation": "3" }, "value": -67.5 },
+        { "when": { "rotation": "4" }, "value": -90 },
+        { "when": { "rotation": "5" }, "value": -112.5 },
+        { "when": { "rotation": "6" }, "value": -135 },
+        { "when": { "rotation": "7" }, "value": -167.5 },
+        { "when": { "rotation": "8" }, "value": -180 },
+        { "when": { "rotation": "9" }, "value": 167.5 },
+        { "when": { "rotation": "10" }, "value": 135 },
+        { "when": { "rotation": "11" }, "value": 112.5 },
+        { "when": { "rotation": "12" }, "value": 90 },
+        { "when": { "rotation": "13" }, "value": 67.5 },
+        { "when": { "rotation": "14" }, "value": 45 },
+        { "when": { "rotation": "15" }, "value": 22.5 }
+      ],
+      "x_rot": -0.45
+    },
+    "layer": "entity_solid",
+    "model": {
+      "texSize": [64, 64],
+      "pose": {
+        "seq": [
+          {
+            "offset": [8, 0, 8]
+          },
+          {
+            "rotation": [0, { "name": "y_rot" }, 0]
+          },
+          {
+            "scale": [0.6666667, -0.6666667, -0.6666667]
+          }
+        ]
+      },
+      "children": {
+        "model": {
+          "pose": {},
+          "children": {
+            "pole": {
+              "pose": {},
+              "cubes": [[-1.0, -42.0, -1.0, 2.0, 42.0, 2.0, 44, 0]]
+            },
+            "bar": {
+              "pose": {},
+              "cubes": [[-10.0, -44.0, -1.0, 20.0, 2.0, 2.0, 0, 42]]
+            }
+          }
+        },
+        "flag": {
+          "pose": {},
+          "children": {
+            "flag": {
+              "pose": {
+                "rotation": [{ "name": "x_rot" }, 0, 0],
+                "offset": [0, -44, 0],
+                "tint": [249, 128, 29]
+              },
+              "cubes": [[-10.0, 0.0, -2.0, 20.0, 40.0, 1.0, 0, 0]]
+            }
+          }
+        }
+      }
+    }
+  },
+  "magenta_banner": {
+    "vars": {
+      "y_rot": [
+        { "when": { "rotation": "0" }, "value": 0 },
+        { "when": { "rotation": "1" }, "value": -22.5 },
+        { "when": { "rotation": "2" }, "value": -45 },
+        { "when": { "rotation": "3" }, "value": -67.5 },
+        { "when": { "rotation": "4" }, "value": -90 },
+        { "when": { "rotation": "5" }, "value": -112.5 },
+        { "when": { "rotation": "6" }, "value": -135 },
+        { "when": { "rotation": "7" }, "value": -167.5 },
+        { "when": { "rotation": "8" }, "value": -180 },
+        { "when": { "rotation": "9" }, "value": 167.5 },
+        { "when": { "rotation": "10" }, "value": 135 },
+        { "when": { "rotation": "11" }, "value": 112.5 },
+        { "when": { "rotation": "12" }, "value": 90 },
+        { "when": { "rotation": "13" }, "value": 67.5 },
+        { "when": { "rotation": "14" }, "value": 45 },
+        { "when": { "rotation": "15" }, "value": 22.5 }
+      ],
+      "x_rot": -0.45
+    },
+    "layer": "entity_solid",
+    "model": {
+      "texSize": [64, 64],
+      "pose": {
+        "seq": [
+          {
+            "offset": [8, 0, 8]
+          },
+          {
+            "rotation": [0, { "name": "y_rot" }, 0]
+          },
+          {
+            "scale": [0.6666667, -0.6666667, -0.6666667]
+          }
+        ]
+      },
+      "children": {
+        "model": {
+          "pose": {},
+          "children": {
+            "pole": {
+              "pose": {},
+              "cubes": [[-1.0, -42.0, -1.0, 2.0, 42.0, 2.0, 44, 0]]
+            },
+            "bar": {
+              "pose": {},
+              "cubes": [[-10.0, -44.0, -1.0, 20.0, 2.0, 2.0, 0, 42]]
+            }
+          }
+        },
+        "flag": {
+          "pose": {},
+          "children": {
+            "flag": {
+              "pose": {
+                "rotation": [{ "name": "x_rot" }, 0, 0],
+                "offset": [0, -44, 0],
+                "tint": [199, 78, 189]
+              },
+              "cubes": [[-10.0, 0.0, -2.0, 20.0, 40.0, 1.0, 0, 0]]
+            }
+          }
+        }
+      }
+    }
+  },
+  "light_blue_banner": {
+    "vars": {
+      "y_rot": [
+        { "when": { "rotation": "0" }, "value": 0 },
+        { "when": { "rotation": "1" }, "value": -22.5 },
+        { "when": { "rotation": "2" }, "value": -45 },
+        { "when": { "rotation": "3" }, "value": -67.5 },
+        { "when": { "rotation": "4" }, "value": -90 },
+        { "when": { "rotation": "5" }, "value": -112.5 },
+        { "when": { "rotation": "6" }, "value": -135 },
+        { "when": { "rotation": "7" }, "value": -167.5 },
+        { "when": { "rotation": "8" }, "value": -180 },
+        { "when": { "rotation": "9" }, "value": 167.5 },
+        { "when": { "rotation": "10" }, "value": 135 },
+        { "when": { "rotation": "11" }, "value": 112.5 },
+        { "when": { "rotation": "12" }, "value": 90 },
+        { "when": { "rotation": "13" }, "value": 67.5 },
+        { "when": { "rotation": "14" }, "value": 45 },
+        { "when": { "rotation": "15" }, "value": 22.5 }
+      ],
+      "x_rot": -0.45
+    },
+    "layer": "entity_solid",
+    "model": {
+      "texSize": [64, 64],
+      "pose": {
+        "seq": [
+          {
+            "offset": [8, 0, 8]
+          },
+          {
+            "rotation": [0, { "name": "y_rot" }, 0]
+          },
+          {
+            "scale": [0.6666667, -0.6666667, -0.6666667]
+          }
+        ]
+      },
+      "children": {
+        "model": {
+          "pose": {},
+          "children": {
+            "pole": {
+              "pose": {},
+              "cubes": [[-1.0, -42.0, -1.0, 2.0, 42.0, 2.0, 44, 0]]
+            },
+            "bar": {
+              "pose": {},
+              "cubes": [[-10.0, -44.0, -1.0, 20.0, 2.0, 2.0, 0, 42]]
+            }
+          }
+        },
+        "flag": {
+          "pose": {},
+          "children": {
+            "flag": {
+              "pose": {
+                "rotation": [{ "name": "x_rot" }, 0, 0],
+                "offset": [0, -44, 0],
+                "tint": [58, 179, 218]
+              },
+              "cubes": [[-10.0, 0.0, -2.0, 20.0, 40.0, 1.0, 0, 0]]
+            }
+          }
+        }
+      }
+    }
+  },
+  "yellow_banner": {
+    "vars": {
+      "y_rot": [
+        { "when": { "rotation": "0" }, "value": 0 },
+        { "when": { "rotation": "1" }, "value": -22.5 },
+        { "when": { "rotation": "2" }, "value": -45 },
+        { "when": { "rotation": "3" }, "value": -67.5 },
+        { "when": { "rotation": "4" }, "value": -90 },
+        { "when": { "rotation": "5" }, "value": -112.5 },
+        { "when": { "rotation": "6" }, "value": -135 },
+        { "when": { "rotation": "7" }, "value": -167.5 },
+        { "when": { "rotation": "8" }, "value": -180 },
+        { "when": { "rotation": "9" }, "value": 167.5 },
+        { "when": { "rotation": "10" }, "value": 135 },
+        { "when": { "rotation": "11" }, "value": 112.5 },
+        { "when": { "rotation": "12" }, "value": 90 },
+        { "when": { "rotation": "13" }, "value": 67.5 },
+        { "when": { "rotation": "14" }, "value": 45 },
+        { "when": { "rotation": "15" }, "value": 22.5 }
+      ],
+      "x_rot": -0.45
+    },
+    "layer": "entity_solid",
+    "model": {
+      "texSize": [64, 64],
+      "pose": {
+        "seq": [
+          {
+            "offset": [8, 0, 8]
+          },
+          {
+            "rotation": [0, { "name": "y_rot" }, 0]
+          },
+          {
+            "scale": [0.6666667, -0.6666667, -0.6666667]
+          }
+        ]
+      },
+      "children": {
+        "model": {
+          "pose": {},
+          "children": {
+            "pole": {
+              "pose": {},
+              "cubes": [[-1.0, -42.0, -1.0, 2.0, 42.0, 2.0, 44, 0]]
+            },
+            "bar": {
+              "pose": {},
+              "cubes": [[-10.0, -44.0, -1.0, 20.0, 2.0, 2.0, 0, 42]]
+            }
+          }
+        },
+        "flag": {
+          "pose": {},
+          "children": {
+            "flag": {
+              "pose": {
+                "rotation": [{ "name": "x_rot" }, 0, 0],
+                "offset": [0, -44, 0],
+                "tint": [254, 216, 61]
+              },
+              "cubes": [[-10.0, 0.0, -2.0, 20.0, 40.0, 1.0, 0, 0]]
+            }
+          }
+        }
+      }
+    }
+  },
+  "lime_banner": {
+    "vars": {
+      "y_rot": [
+        { "when": { "rotation": "0" }, "value": 0 },
+        { "when": { "rotation": "1" }, "value": -22.5 },
+        { "when": { "rotation": "2" }, "value": -45 },
+        { "when": { "rotation": "3" }, "value": -67.5 },
+        { "when": { "rotation": "4" }, "value": -90 },
+        { "when": { "rotation": "5" }, "value": -112.5 },
+        { "when": { "rotation": "6" }, "value": -135 },
+        { "when": { "rotation": "7" }, "value": -167.5 },
+        { "when": { "rotation": "8" }, "value": -180 },
+        { "when": { "rotation": "9" }, "value": 167.5 },
+        { "when": { "rotation": "10" }, "value": 135 },
+        { "when": { "rotation": "11" }, "value": 112.5 },
+        { "when": { "rotation": "12" }, "value": 90 },
+        { "when": { "rotation": "13" }, "value": 67.5 },
+        { "when": { "rotation": "14" }, "value": 45 },
+        { "when": { "rotation": "15" }, "value": 22.5 }
+      ],
+      "x_rot": -0.45
+    },
+    "layer": "entity_solid",
+    "model": {
+      "texSize": [64, 64],
+      "pose": {
+        "seq": [
+          {
+            "offset": [8, 0, 8]
+          },
+          {
+            "rotation": [0, { "name": "y_rot" }, 0]
+          },
+          {
+            "scale": [0.6666667, -0.6666667, -0.6666667]
+          }
+        ]
+      },
+      "children": {
+        "model": {
+          "pose": {},
+          "children": {
+            "pole": {
+              "pose": {},
+              "cubes": [[-1.0, -42.0, -1.0, 2.0, 42.0, 2.0, 44, 0]]
+            },
+            "bar": {
+              "pose": {},
+              "cubes": [[-10.0, -44.0, -1.0, 20.0, 2.0, 2.0, 0, 42]]
+            }
+          }
+        },
+        "flag": {
+          "pose": {},
+          "children": {
+            "flag": {
+              "pose": {
+                "rotation": [{ "name": "x_rot" }, 0, 0],
+                "offset": [0, -44, 0],
+                "tint": [128, 199, 31]
+              },
+              "cubes": [[-10.0, 0.0, -2.0, 20.0, 40.0, 1.0, 0, 0]]
+            }
+          }
+        }
+      }
+    }
+  },
+  "pink_banner": {
+    "vars": {
+      "y_rot": [
+        { "when": { "rotation": "0" }, "value": 0 },
+        { "when": { "rotation": "1" }, "value": -22.5 },
+        { "when": { "rotation": "2" }, "value": -45 },
+        { "when": { "rotation": "3" }, "value": -67.5 },
+        { "when": { "rotation": "4" }, "value": -90 },
+        { "when": { "rotation": "5" }, "value": -112.5 },
+        { "when": { "rotation": "6" }, "value": -135 },
+        { "when": { "rotation": "7" }, "value": -167.5 },
+        { "when": { "rotation": "8" }, "value": -180 },
+        { "when": { "rotation": "9" }, "value": 167.5 },
+        { "when": { "rotation": "10" }, "value": 135 },
+        { "when": { "rotation": "11" }, "value": 112.5 },
+        { "when": { "rotation": "12" }, "value": 90 },
+        { "when": { "rotation": "13" }, "value": 67.5 },
+        { "when": { "rotation": "14" }, "value": 45 },
+        { "when": { "rotation": "15" }, "value": 22.5 }
+      ],
+      "x_rot": -0.45
+    },
+    "layer": "entity_solid",
+    "model": {
+      "texSize": [64, 64],
+      "pose": {
+        "seq": [
+          {
+            "offset": [8, 0, 8]
+          },
+          {
+            "rotation": [0, { "name": "y_rot" }, 0]
+          },
+          {
+            "scale": [0.6666667, -0.6666667, -0.6666667]
+          }
+        ]
+      },
+      "children": {
+        "model": {
+          "pose": {},
+          "children": {
+            "pole": {
+              "pose": {},
+              "cubes": [[-1.0, -42.0, -1.0, 2.0, 42.0, 2.0, 44, 0]]
+            },
+            "bar": {
+              "pose": {},
+              "cubes": [[-10.0, -44.0, -1.0, 20.0, 2.0, 2.0, 0, 42]]
+            }
+          }
+        },
+        "flag": {
+          "pose": {},
+          "children": {
+            "flag": {
+              "pose": {
+                "rotation": [{ "name": "x_rot" }, 0, 0],
+                "offset": [0, -44, 0],
+                "tint": [243, 139, 170]
+              },
+              "cubes": [[-10.0, 0.0, -2.0, 20.0, 40.0, 1.0, 0, 0]]
+            }
+          }
+        }
+      }
+    }
+  },
+  "gray_banner": {
+    "vars": {
+      "y_rot": [
+        { "when": { "rotation": "0" }, "value": 0 },
+        { "when": { "rotation": "1" }, "value": -22.5 },
+        { "when": { "rotation": "2" }, "value": -45 },
+        { "when": { "rotation": "3" }, "value": -67.5 },
+        { "when": { "rotation": "4" }, "value": -90 },
+        { "when": { "rotation": "5" }, "value": -112.5 },
+        { "when": { "rotation": "6" }, "value": -135 },
+        { "when": { "rotation": "7" }, "value": -167.5 },
+        { "when": { "rotation": "8" }, "value": -180 },
+        { "when": { "rotation": "9" }, "value": 167.5 },
+        { "when": { "rotation": "10" }, "value": 135 },
+        { "when": { "rotation": "11" }, "value": 112.5 },
+        { "when": { "rotation": "12" }, "value": 90 },
+        { "when": { "rotation": "13" }, "value": 67.5 },
+        { "when": { "rotation": "14" }, "value": 45 },
+        { "when": { "rotation": "15" }, "value": 22.5 }
+      ],
+      "x_rot": -0.45
+    },
+    "layer": "entity_solid",
+    "model": {
+      "texSize": [64, 64],
+      "pose": {
+        "seq": [
+          {
+            "offset": [8, 0, 8]
+          },
+          {
+            "rotation": [0, { "name": "y_rot" }, 0]
+          },
+          {
+            "scale": [0.6666667, -0.6666667, -0.6666667]
+          }
+        ]
+      },
+      "children": {
+        "model": {
+          "pose": {},
+          "children": {
+            "pole": {
+              "pose": {},
+              "cubes": [[-1.0, -42.0, -1.0, 2.0, 42.0, 2.0, 44, 0]]
+            },
+            "bar": {
+              "pose": {},
+              "cubes": [[-10.0, -44.0, -1.0, 20.0, 2.0, 2.0, 0, 42]]
+            }
+          }
+        },
+        "flag": {
+          "pose": {},
+          "children": {
+            "flag": {
+              "pose": {
+                "rotation": [{ "name": "x_rot" }, 0, 0],
+                "offset": [0, -44, 0],
+                "tint": [71, 79, 82]
+              },
+              "cubes": [[-10.0, 0.0, -2.0, 20.0, 40.0, 1.0, 0, 0]]
+            }
+          }
+        }
+      }
+    }
+  },
+  "light_gray_banner": {
+    "vars": {
+      "y_rot": [
+        { "when": { "rotation": "0" }, "value": 0 },
+        { "when": { "rotation": "1" }, "value": -22.5 },
+        { "when": { "rotation": "2" }, "value": -45 },
+        { "when": { "rotation": "3" }, "value": -67.5 },
+        { "when": { "rotation": "4" }, "value": -90 },
+        { "when": { "rotation": "5" }, "value": -112.5 },
+        { "when": { "rotation": "6" }, "value": -135 },
+        { "when": { "rotation": "7" }, "value": -167.5 },
+        { "when": { "rotation": "8" }, "value": -180 },
+        { "when": { "rotation": "9" }, "value": 167.5 },
+        { "when": { "rotation": "10" }, "value": 135 },
+        { "when": { "rotation": "11" }, "value": 112.5 },
+        { "when": { "rotation": "12" }, "value": 90 },
+        { "when": { "rotation": "13" }, "value": 67.5 },
+        { "when": { "rotation": "14" }, "value": 45 },
+        { "when": { "rotation": "15" }, "value": 22.5 }
+      ],
+      "x_rot": -0.45
+    },
+    "layer": "entity_solid",
+    "model": {
+      "texSize": [64, 64],
+      "pose": {
+        "seq": [
+          {
+            "offset": [8, 0, 8]
+          },
+          {
+            "rotation": [0, { "name": "y_rot" }, 0]
+          },
+          {
+            "scale": [0.6666667, -0.6666667, -0.6666667]
+          }
+        ]
+      },
+      "children": {
+        "model": {
+          "pose": {},
+          "children": {
+            "pole": {
+              "pose": {},
+              "cubes": [[-1.0, -42.0, -1.0, 2.0, 42.0, 2.0, 44, 0]]
+            },
+            "bar": {
+              "pose": {},
+              "cubes": [[-10.0, -44.0, -1.0, 20.0, 2.0, 2.0, 0, 42]]
+            }
+          }
+        },
+        "flag": {
+          "pose": {},
+          "children": {
+            "flag": {
+              "pose": {
+                "rotation": [{ "name": "x_rot" }, 0, 0],
+                "offset": [0, -44, 0],
+                "tint": [157, 157, 151]
+              },
+              "cubes": [[-10.0, 0.0, -2.0, 20.0, 40.0, 1.0, 0, 0]]
+            }
+          }
+        }
+      }
+    }
+  },
+  "cyan_banner": {
+    "vars": {
+      "y_rot": [
+        { "when": { "rotation": "0" }, "value": 0 },
+        { "when": { "rotation": "1" }, "value": -22.5 },
+        { "when": { "rotation": "2" }, "value": -45 },
+        { "when": { "rotation": "3" }, "value": -67.5 },
+        { "when": { "rotation": "4" }, "value": -90 },
+        { "when": { "rotation": "5" }, "value": -112.5 },
+        { "when": { "rotation": "6" }, "value": -135 },
+        { "when": { "rotation": "7" }, "value": -167.5 },
+        { "when": { "rotation": "8" }, "value": -180 },
+        { "when": { "rotation": "9" }, "value": 167.5 },
+        { "when": { "rotation": "10" }, "value": 135 },
+        { "when": { "rotation": "11" }, "value": 112.5 },
+        { "when": { "rotation": "12" }, "value": 90 },
+        { "when": { "rotation": "13" }, "value": 67.5 },
+        { "when": { "rotation": "14" }, "value": 45 },
+        { "when": { "rotation": "15" }, "value": 22.5 }
+      ],
+      "x_rot": -0.45
+    },
+    "layer": "entity_solid",
+    "model": {
+      "texSize": [64, 64],
+      "pose": {
+        "seq": [
+          {
+            "offset": [8, 0, 8]
+          },
+          {
+            "rotation": [0, { "name": "y_rot" }, 0]
+          },
+          {
+            "scale": [0.6666667, -0.6666667, -0.6666667]
+          }
+        ]
+      },
+      "children": {
+        "model": {
+          "pose": {},
+          "children": {
+            "pole": {
+              "pose": {},
+              "cubes": [[-1.0, -42.0, -1.0, 2.0, 42.0, 2.0, 44, 0]]
+            },
+            "bar": {
+              "pose": {},
+              "cubes": [[-10.0, -44.0, -1.0, 20.0, 2.0, 2.0, 0, 42]]
+            }
+          }
+        },
+        "flag": {
+          "pose": {},
+          "children": {
+            "flag": {
+              "pose": {
+                "rotation": [{ "name": "x_rot" }, 0, 0],
+                "offset": [0, -44, 0],
+                "tint": [22, 156, 156]
+              },
+              "cubes": [[-10.0, 0.0, -2.0, 20.0, 40.0, 1.0, 0, 0]]
+            }
+          }
+        }
+      }
+    }
+  },
+  "purple_banner": {
+    "vars": {
+      "y_rot": [
+        { "when": { "rotation": "0" }, "value": 0 },
+        { "when": { "rotation": "1" }, "value": -22.5 },
+        { "when": { "rotation": "2" }, "value": -45 },
+        { "when": { "rotation": "3" }, "value": -67.5 },
+        { "when": { "rotation": "4" }, "value": -90 },
+        { "when": { "rotation": "5" }, "value": -112.5 },
+        { "when": { "rotation": "6" }, "value": -135 },
+        { "when": { "rotation": "7" }, "value": -167.5 },
+        { "when": { "rotation": "8" }, "value": -180 },
+        { "when": { "rotation": "9" }, "value": 167.5 },
+        { "when": { "rotation": "10" }, "value": 135 },
+        { "when": { "rotation": "11" }, "value": 112.5 },
+        { "when": { "rotation": "12" }, "value": 90 },
+        { "when": { "rotation": "13" }, "value": 67.5 },
+        { "when": { "rotation": "14" }, "value": 45 },
+        { "when": { "rotation": "15" }, "value": 22.5 }
+      ],
+      "x_rot": -0.45
+    },
+    "layer": "entity_solid",
+    "model": {
+      "texSize": [64, 64],
+      "pose": {
+        "seq": [
+          {
+            "offset": [8, 0, 8]
+          },
+          {
+            "rotation": [0, { "name": "y_rot" }, 0]
+          },
+          {
+            "scale": [0.6666667, -0.6666667, -0.6666667]
+          }
+        ]
+      },
+      "children": {
+        "model": {
+          "pose": {},
+          "children": {
+            "pole": {
+              "pose": {},
+              "cubes": [[-1.0, -42.0, -1.0, 2.0, 42.0, 2.0, 44, 0]]
+            },
+            "bar": {
+              "pose": {},
+              "cubes": [[-10.0, -44.0, -1.0, 20.0, 2.0, 2.0, 0, 42]]
+            }
+          }
+        },
+        "flag": {
+          "pose": {},
+          "children": {
+            "flag": {
+              "pose": {
+                "rotation": [{ "name": "x_rot" }, 0, 0],
+                "offset": [0, -44, 0],
+                "tint": [137, 50, 184]
+              },
+              "cubes": [[-10.0, 0.0, -2.0, 20.0, 40.0, 1.0, 0, 0]]
+            }
+          }
+        }
+      }
+    }
+  },
+  "blue_banner": {
+    "vars": {
+      "y_rot": [
+        { "when": { "rotation": "0" }, "value": 0 },
+        { "when": { "rotation": "1" }, "value": -22.5 },
+        { "when": { "rotation": "2" }, "value": -45 },
+        { "when": { "rotation": "3" }, "value": -67.5 },
+        { "when": { "rotation": "4" }, "value": -90 },
+        { "when": { "rotation": "5" }, "value": -112.5 },
+        { "when": { "rotation": "6" }, "value": -135 },
+        { "when": { "rotation": "7" }, "value": -167.5 },
+        { "when": { "rotation": "8" }, "value": -180 },
+        { "when": { "rotation": "9" }, "value": 167.5 },
+        { "when": { "rotation": "10" }, "value": 135 },
+        { "when": { "rotation": "11" }, "value": 112.5 },
+        { "when": { "rotation": "12" }, "value": 90 },
+        { "when": { "rotation": "13" }, "value": 67.5 },
+        { "when": { "rotation": "14" }, "value": 45 },
+        { "when": { "rotation": "15" }, "value": 22.5 }
+      ],
+      "x_rot": -0.45
+    },
+    "layer": "entity_solid",
+    "model": {
+      "texSize": [64, 64],
+      "pose": {
+        "seq": [
+          {
+            "offset": [8, 0, 8]
+          },
+          {
+            "rotation": [0, { "name": "y_rot" }, 0]
+          },
+          {
+            "scale": [0.6666667, -0.6666667, -0.6666667]
+          }
+        ]
+      },
+      "children": {
+        "model": {
+          "pose": {},
+          "children": {
+            "pole": {
+              "pose": {},
+              "cubes": [[-1.0, -42.0, -1.0, 2.0, 42.0, 2.0, 44, 0]]
+            },
+            "bar": {
+              "pose": {},
+              "cubes": [[-10.0, -44.0, -1.0, 20.0, 2.0, 2.0, 0, 42]]
+            }
+          }
+        },
+        "flag": {
+          "pose": {},
+          "children": {
+            "flag": {
+              "pose": {
+                "rotation": [{ "name": "x_rot" }, 0, 0],
+                "offset": [0, -44, 0],
+                "tint": [60, 68, 170]
+              },
+              "cubes": [[-10.0, 0.0, -2.0, 20.0, 40.0, 1.0, 0, 0]]
+            }
+          }
+        }
+      }
+    }
+  },
+  "brown_banner": {
+    "vars": {
+      "y_rot": [
+        { "when": { "rotation": "0" }, "value": 0 },
+        { "when": { "rotation": "1" }, "value": -22.5 },
+        { "when": { "rotation": "2" }, "value": -45 },
+        { "when": { "rotation": "3" }, "value": -67.5 },
+        { "when": { "rotation": "4" }, "value": -90 },
+        { "when": { "rotation": "5" }, "value": -112.5 },
+        { "when": { "rotation": "6" }, "value": -135 },
+        { "when": { "rotation": "7" }, "value": -167.5 },
+        { "when": { "rotation": "8" }, "value": -180 },
+        { "when": { "rotation": "9" }, "value": 167.5 },
+        { "when": { "rotation": "10" }, "value": 135 },
+        { "when": { "rotation": "11" }, "value": 112.5 },
+        { "when": { "rotation": "12" }, "value": 90 },
+        { "when": { "rotation": "13" }, "value": 67.5 },
+        { "when": { "rotation": "14" }, "value": 45 },
+        { "when": { "rotation": "15" }, "value": 22.5 }
+      ],
+      "x_rot": -0.45
+    },
+    "layer": "entity_solid",
+    "model": {
+      "texSize": [64, 64],
+      "pose": {
+        "seq": [
+          {
+            "offset": [8, 0, 8]
+          },
+          {
+            "rotation": [0, { "name": "y_rot" }, 0]
+          },
+          {
+            "scale": [0.6666667, -0.6666667, -0.6666667]
+          }
+        ]
+      },
+      "children": {
+        "model": {
+          "pose": {},
+          "children": {
+            "pole": {
+              "pose": {},
+              "cubes": [[-1.0, -42.0, -1.0, 2.0, 42.0, 2.0, 44, 0]]
+            },
+            "bar": {
+              "pose": {},
+              "cubes": [[-10.0, -44.0, -1.0, 20.0, 2.0, 2.0, 0, 42]]
+            }
+          }
+        },
+        "flag": {
+          "pose": {},
+          "children": {
+            "flag": {
+              "pose": {
+                "rotation": [{ "name": "x_rot" }, 0, 0],
+                "offset": [0, -44, 0],
+                "tint": [131, 84, 50]
+              },
+              "cubes": [[-10.0, 0.0, -2.0, 20.0, 40.0, 1.0, 0, 0]]
+            }
+          }
+        }
+      }
+    }
+  },
+  "green_banner": {
+    "vars": {
+      "y_rot": [
+        { "when": { "rotation": "0" }, "value": 0 },
+        { "when": { "rotation": "1" }, "value": -22.5 },
+        { "when": { "rotation": "2" }, "value": -45 },
+        { "when": { "rotation": "3" }, "value": -67.5 },
+        { "when": { "rotation": "4" }, "value": -90 },
+        { "when": { "rotation": "5" }, "value": -112.5 },
+        { "when": { "rotation": "6" }, "value": -135 },
+        { "when": { "rotation": "7" }, "value": -167.5 },
+        { "when": { "rotation": "8" }, "value": -180 },
+        { "when": { "rotation": "9" }, "value": 167.5 },
+        { "when": { "rotation": "10" }, "value": 135 },
+        { "when": { "rotation": "11" }, "value": 112.5 },
+        { "when": { "rotation": "12" }, "value": 90 },
+        { "when": { "rotation": "13" }, "value": 67.5 },
+        { "when": { "rotation": "14" }, "value": 45 },
+        { "when": { "rotation": "15" }, "value": 22.5 }
+      ],
+      "x_rot": -0.45
+    },
+    "layer": "entity_solid",
+    "model": {
+      "texSize": [64, 64],
+      "pose": {
+        "seq": [
+          {
+            "offset": [8, 0, 8]
+          },
+          {
+            "rotation": [0, { "name": "y_rot" }, 0]
+          },
+          {
+            "scale": [0.6666667, -0.6666667, -0.6666667]
+          }
+        ]
+      },
+      "children": {
+        "model": {
+          "pose": {},
+          "children": {
+            "pole": {
+              "pose": {},
+              "cubes": [[-1.0, -42.0, -1.0, 2.0, 42.0, 2.0, 44, 0]]
+            },
+            "bar": {
+              "pose": {},
+              "cubes": [[-10.0, -44.0, -1.0, 20.0, 2.0, 2.0, 0, 42]]
+            }
+          }
+        },
+        "flag": {
+          "pose": {},
+          "children": {
+            "flag": {
+              "pose": {
+                "rotation": [{ "name": "x_rot" }, 0, 0],
+                "offset": [0, -44, 0],
+                "tint": [94, 124, 22]
+              },
+              "cubes": [[-10.0, 0.0, -2.0, 20.0, 40.0, 1.0, 0, 0]]
+            }
+          }
+        }
+      }
+    }
+  },
+  "red_banner": {
+    "vars": {
+      "y_rot": [
+        { "when": { "rotation": "0" }, "value": 0 },
+        { "when": { "rotation": "1" }, "value": -22.5 },
+        { "when": { "rotation": "2" }, "value": -45 },
+        { "when": { "rotation": "3" }, "value": -67.5 },
+        { "when": { "rotation": "4" }, "value": -90 },
+        { "when": { "rotation": "5" }, "value": -112.5 },
+        { "when": { "rotation": "6" }, "value": -135 },
+        { "when": { "rotation": "7" }, "value": -167.5 },
+        { "when": { "rotation": "8" }, "value": -180 },
+        { "when": { "rotation": "9" }, "value": 167.5 },
+        { "when": { "rotation": "10" }, "value": 135 },
+        { "when": { "rotation": "11" }, "value": 112.5 },
+        { "when": { "rotation": "12" }, "value": 90 },
+        { "when": { "rotation": "13" }, "value": 67.5 },
+        { "when": { "rotation": "14" }, "value": 45 },
+        { "when": { "rotation": "15" }, "value": 22.5 }
+      ],
+      "x_rot": -0.45
+    },
+    "layer": "entity_solid",
+    "model": {
+      "texSize": [64, 64],
+      "pose": {
+        "seq": [
+          {
+            "offset": [8, 0, 8]
+          },
+          {
+            "rotation": [0, { "name": "y_rot" }, 0]
+          },
+          {
+            "scale": [0.6666667, -0.6666667, -0.6666667]
+          }
+        ]
+      },
+      "children": {
+        "model": {
+          "pose": {},
+          "children": {
+            "pole": {
+              "pose": {},
+              "cubes": [[-1.0, -42.0, -1.0, 2.0, 42.0, 2.0, 44, 0]]
+            },
+            "bar": {
+              "pose": {},
+              "cubes": [[-10.0, -44.0, -1.0, 20.0, 2.0, 2.0, 0, 42]]
+            }
+          }
+        },
+        "flag": {
+          "pose": {},
+          "children": {
+            "flag": {
+              "pose": {
+                "rotation": [{ "name": "x_rot" }, 0, 0],
+                "offset": [0, -44, 0],
+                "tint": [176, 46, 38]
+              },
+              "cubes": [[-10.0, 0.0, -2.0, 20.0, 40.0, 1.0, 0, 0]]
+            }
+          }
+        }
+      }
+    }
+  },
+  "black_banner": {
+    "vars": {
+      "y_rot": [
+        { "when": { "rotation": "0" }, "value": 0 },
+        { "when": { "rotation": "1" }, "value": -22.5 },
+        { "when": { "rotation": "2" }, "value": -45 },
+        { "when": { "rotation": "3" }, "value": -67.5 },
+        { "when": { "rotation": "4" }, "value": -90 },
+        { "when": { "rotation": "5" }, "value": -112.5 },
+        { "when": { "rotation": "6" }, "value": -135 },
+        { "when": { "rotation": "7" }, "value": -167.5 },
+        { "when": { "rotation": "8" }, "value": -180 },
+        { "when": { "rotation": "9" }, "value": 167.5 },
+        { "when": { "rotation": "10" }, "value": 135 },
+        { "when": { "rotation": "11" }, "value": 112.5 },
+        { "when": { "rotation": "12" }, "value": 90 },
+        { "when": { "rotation": "13" }, "value": 67.5 },
+        { "when": { "rotation": "14" }, "value": 45 },
+        { "when": { "rotation": "15" }, "value": 22.5 }
+      ],
+      "x_rot": -0.45
+    },
+    "layer": "entity_solid",
+    "model": {
+      "texSize": [64, 64],
+      "pose": {
+        "seq": [
+          {
+            "offset": [8, 0, 8]
+          },
+          {
+            "rotation": [0, { "name": "y_rot" }, 0]
+          },
+          {
+            "scale": [0.6666667, -0.6666667, -0.6666667]
+          }
+        ]
+      },
+      "children": {
+        "model": {
+          "pose": {},
+          "children": {
+            "pole": {
+              "pose": {},
+              "cubes": [[-1.0, -42.0, -1.0, 2.0, 42.0, 2.0, 44, 0]]
+            },
+            "bar": {
+              "pose": {},
+              "cubes": [[-10.0, -44.0, -1.0, 20.0, 2.0, 2.0, 0, 42]]
+            }
+          }
+        },
+        "flag": {
+          "pose": {},
+          "children": {
+            "flag": {
+              "pose": {
+                "rotation": [{ "name": "x_rot" }, 0, 0],
+                "offset": [0, -44, 0],
+                "tint": [29, 29, 33]
+              },
+              "cubes": [[-10.0, 0.0, -2.0, 20.0, 40.0, 1.0, 0, 0]]
+            }
+          }
+        }
+      }
+    }
+  },
+  "white_wall_banner": {
+    "vars": {
+      "y_rot": [
+        { "when": { "facing": "west" }, "value": -90 },
+        { "when": { "facing": "east" }, "value": 90 },
+        { "when": { "facing": "north" }, "value": 0 },
+        { "when": { "facing": "south" }, "value": 180 }
+      ],
+      "x_rot": -0.45
+    },
+    "layer": "entity_solid",
+    "model": {
+      "texSize": [64, 64],
+      "pose": {
+        "seq": [
+          {
+            "offset": [8, 0, 8]
+          },
+          {
+            "rotation": [0, { "name": "y_rot" }, 0]
+          },
+          {
+            "scale": [0.6666667, -0.6666667, -0.6666667]
+          }
+        ]
+      }
+    },
+    "children": {
+      "model": {
+        "pose": {},
+        "children": {
+          "bar": {
+            "pose": {},
+            "cubes": [[-10.0, -20.5, 9.5, 20.0, 2.0, 2.0, 0, 42]]
+          }
+        }
+      },
+      "flag": {
+        "pose": {},
+        "children": {
+          "flag": {
+            "pose": {
+              "rotation": [{ "name": "x_rot" }, 0, 0],
+              "offset": [0, -20.5, 10.5],
+              "tint": [249, 255, 254]
+            },
+            "cubes": [[-10.0, 0.0, -2.0, 20.0, 40.0, 1.0, 0, 0]]
+          }
+        }
+      }
+    }
+  },
+  "orange_wall_banner": {
+    "vars": {
+      "y_rot": [
+        { "when": { "facing": "west" }, "value": -90 },
+        { "when": { "facing": "east" }, "value": 90 },
+        { "when": { "facing": "north" }, "value": 0 },
+        { "when": { "facing": "south" }, "value": 180 }
+      ],
+      "x_rot": -0.45
+    },
+    "layer": "entity_solid",
+    "model": {
+      "texSize": [64, 64],
+      "pose": {
+        "seq": [
+          {
+            "offset": [8, 0, 8]
+          },
+          {
+            "rotation": [0, { "name": "y_rot" }, 0]
+          },
+          {
+            "scale": [0.6666667, -0.6666667, -0.6666667]
+          }
+        ]
+      },
+      "children": {
+        "model": {
+          "pose": {},
+          "children": {
+            "bar": {
+              "pose": {},
+              "cubes": [[-10.0, -20.5, 9.5, 20.0, 2.0, 2.0, 0, 42]]
+            }
+          }
+        },
+        "flag": {
+          "pose": {},
+          "children": {
+            "flag": {
+              "pose": {
+                "rotation": [{ "name": "x_rot" }, 0, 0],
+                "offset": [0, -20.5, 10.5],
+                "tint": [249, 128, 29]
+              },
+              "cubes": [[-10.0, 0.0, -2.0, 20.0, 40.0, 1.0, 0, 0]]
+            }
+          }
+        }
+      }
+    }
+  },
+  "magenta_wall_banner": {
+    "vars": {
+      "y_rot": [
+        { "when": { "facing": "west" }, "value": -90 },
+        { "when": { "facing": "east" }, "value": 90 },
+        { "when": { "facing": "north" }, "value": 0 },
+        { "when": { "facing": "south" }, "value": 180 }
+      ],
+      "x_rot": -0.45
+    },
+    "layer": "entity_solid",
+    "model": {
+      "texSize": [64, 64],
+      "pose": {
+        "seq": [
+          {
+            "offset": [8, 0, 8]
+          },
+          {
+            "rotation": [0, { "name": "y_rot" }, 0]
+          },
+          {
+            "scale": [0.6666667, -0.6666667, -0.6666667]
+          }
+        ]
+      },
+      "children": {
+        "model": {
+          "pose": {},
+          "children": {
+            "bar": {
+              "pose": {},
+              "cubes": [[-10.0, -20.5, 9.5, 20.0, 2.0, 2.0, 0, 42]]
+            }
+          }
+        },
+        "flag": {
+          "pose": {},
+          "children": {
+            "flag": {
+              "pose": {
+                "rotation": [{ "name": "x_rot" }, 0, 0],
+                "offset": [0, -20.5, 10.5],
+                "tint": [199, 78, 189]
+              },
+              "cubes": [[-10.0, 0.0, -2.0, 20.0, 40.0, 1.0, 0, 0]]
+            }
+          }
+        }
+      }
+    }
+  },
+  "light_wall_banner": {
+    "vars": {
+      "y_rot": [
+        { "when": { "facing": "west" }, "value": -90 },
+        { "when": { "facing": "east" }, "value": 90 },
+        { "when": { "facing": "north" }, "value": 0 },
+        { "when": { "facing": "south" }, "value": 180 }
+      ],
+      "x_rot": -0.45
+    },
+    "layer": "entity_solid",
+    "model": {
+      "texSize": [64, 64],
+      "pose": {
+        "seq": [
+          {
+            "offset": [8, 0, 8]
+          },
+          {
+            "rotation": [0, { "name": "y_rot" }, 0]
+          },
+          {
+            "scale": [0.6666667, -0.6666667, -0.6666667]
+          }
+        ]
+      },
+      "children": {
+        "model": {
+          "pose": {},
+          "children": {
+            "bar": {
+              "pose": {},
+              "cubes": [[-10.0, -20.5, 9.5, 20.0, 2.0, 2.0, 0, 42]]
+            }
+          }
+        },
+        "flag": {
+          "pose": {},
+          "children": {
+            "flag": {
+              "pose": {
+                "rotation": [{ "name": "x_rot" }, 0, 0],
+                "offset": [0, -20.5, 10.5],
+                "tint": [58, 179, 218]
+              },
+              "cubes": [[-10.0, 0.0, -2.0, 20.0, 40.0, 1.0, 0, 0]]
+            }
+          }
+        }
+      }
+    }
+  },
+  "yellow_wall_banner": {
+    "vars": {
+      "y_rot": [
+        { "when": { "facing": "west" }, "value": -90 },
+        { "when": { "facing": "east" }, "value": 90 },
+        { "when": { "facing": "north" }, "value": 0 },
+        { "when": { "facing": "south" }, "value": 180 }
+      ],
+      "x_rot": -0.45
+    },
+    "layer": "entity_solid",
+    "model": {
+      "texSize": [64, 64],
+      "pose": {
+        "seq": [
+          {
+            "offset": [8, 0, 8]
+          },
+          {
+            "rotation": [0, { "name": "y_rot" }, 0]
+          },
+          {
+            "scale": [0.6666667, -0.6666667, -0.6666667]
+          }
+        ]
+      },
+      "children": {
+        "model": {
+          "pose": {},
+          "children": {
+            "bar": {
+              "pose": {},
+              "cubes": [[-10.0, -20.5, 9.5, 20.0, 2.0, 2.0, 0, 42]]
+            }
+          }
+        },
+        "flag": {
+          "pose": {},
+          "children": {
+            "flag": {
+              "pose": {
+                "rotation": [{ "name": "x_rot" }, 0, 0],
+                "offset": [0, -20.5, 10.5],
+                "tint": [254, 216, 61]
+              },
+              "cubes": [[-10.0, 0.0, -2.0, 20.0, 40.0, 1.0, 0, 0]]
+            }
+          }
+        }
+      }
+    }
+  },
+  "lime_wall_banner": {
+    "vars": {
+      "y_rot": [
+        { "when": { "facing": "west" }, "value": -90 },
+        { "when": { "facing": "east" }, "value": 90 },
+        { "when": { "facing": "north" }, "value": 0 },
+        { "when": { "facing": "south" }, "value": 180 }
+      ],
+      "x_rot": -0.45
+    },
+    "layer": "entity_solid",
+    "model": {
+      "texSize": [64, 64],
+      "pose": {
+        "seq": [
+          {
+            "offset": [8, 0, 8]
+          },
+          {
+            "rotation": [0, { "name": "y_rot" }, 0]
+          },
+          {
+            "scale": [0.6666667, -0.6666667, -0.6666667]
+          }
+        ]
+      },
+      "children": {
+        "model": {
+          "pose": {},
+          "children": {
+            "bar": {
+              "pose": {},
+              "cubes": [[-10.0, -20.5, 9.5, 20.0, 2.0, 2.0, 0, 42]]
+            }
+          }
+        },
+        "flag": {
+          "pose": {},
+          "children": {
+            "flag": {
+              "pose": {
+                "rotation": [{ "name": "x_rot" }, 0, 0],
+                "offset": [0, -20.5, 10.5],
+                "tint": [128, 199, 31]
+              },
+              "cubes": [[-10.0, 0.0, -2.0, 20.0, 40.0, 1.0, 0, 0]]
+            }
+          }
+        }
+      }
+    }
+  },
+  "pink_wall_banner": {
+    "vars": {
+      "y_rot": [
+        { "when": { "facing": "west" }, "value": -90 },
+        { "when": { "facing": "east" }, "value": 90 },
+        { "when": { "facing": "north" }, "value": 0 },
+        { "when": { "facing": "south" }, "value": 180 }
+      ],
+      "x_rot": -0.45
+    },
+    "layer": "entity_solid",
+    "model": {
+      "texSize": [64, 64],
+      "pose": {
+        "seq": [
+          {
+            "offset": [8, 0, 8]
+          },
+          {
+            "rotation": [0, { "name": "y_rot" }, 0]
+          },
+          {
+            "scale": [0.6666667, -0.6666667, -0.6666667]
+          }
+        ]
+      },
+      "children": {
+        "model": {
+          "pose": {},
+          "children": {
+            "bar": {
+              "pose": {},
+              "cubes": [[-10.0, -20.5, 9.5, 20.0, 2.0, 2.0, 0, 42]]
+            }
+          }
+        },
+        "flag": {
+          "pose": {},
+          "children": {
+            "flag": {
+              "pose": {
+                "rotation": [{ "name": "x_rot" }, 0, 0],
+                "offset": [0, -20.5, 10.5],
+                "tint": [243, 139, 170]
+              },
+              "cubes": [[-10.0, 0.0, -2.0, 20.0, 40.0, 1.0, 0, 0]]
+            }
+          }
+        }
+      }
+    }
+  },
+  "gray_wall_banner": {
+    "vars": {
+      "y_rot": [
+        { "when": { "facing": "west" }, "value": -90 },
+        { "when": { "facing": "east" }, "value": 90 },
+        { "when": { "facing": "north" }, "value": 0 },
+        { "when": { "facing": "south" }, "value": 180 }
+      ],
+      "x_rot": -0.45
+    },
+    "layer": "entity_solid",
+    "model": {
+      "texSize": [64, 64],
+      "pose": {
+        "seq": [
+          {
+            "offset": [8, 0, 8]
+          },
+          {
+            "rotation": [0, { "name": "y_rot" }, 0]
+          },
+          {
+            "scale": [0.6666667, -0.6666667, -0.6666667]
+          }
+        ]
+      },
+      "children": {
+        "model": {
+          "pose": {},
+          "children": {
+            "bar": {
+              "pose": {},
+              "cubes": [[-10.0, -20.5, 9.5, 20.0, 2.0, 2.0, 0, 42]]
+            }
+          }
+        },
+        "flag": {
+          "pose": {},
+          "children": {
+            "flag": {
+              "pose": {
+                "rotation": [{ "name": "x_rot" }, 0, 0],
+                "offset": [0, -20.5, 10.5],
+                "tint": [71, 79, 82]
+              },
+              "cubes": [[-10.0, 0.0, -2.0, 20.0, 40.0, 1.0, 0, 0]]
+            }
+          }
+        }
+      }
+    }
+  },
+  "light_gray_wall_banner": {
+    "vars": {
+      "y_rot": [
+        { "when": { "facing": "west" }, "value": -90 },
+        { "when": { "facing": "east" }, "value": 90 },
+        { "when": { "facing": "north" }, "value": 0 },
+        { "when": { "facing": "south" }, "value": 180 }
+      ],
+      "x_rot": -0.45
+    },
+    "layer": "entity_solid",
+    "model": {
+      "texSize": [64, 64],
+      "pose": {
+        "seq": [
+          {
+            "offset": [8, 0, 8]
+          },
+          {
+            "rotation": [0, { "name": "y_rot" }, 0]
+          },
+          {
+            "scale": [0.6666667, -0.6666667, -0.6666667]
+          }
+        ]
+      },
+      "children": {
+        "model": {
+          "pose": {},
+          "children": {
+            "bar": {
+              "pose": {},
+              "cubes": [[-10.0, -20.5, 9.5, 20.0, 2.0, 2.0, 0, 42]]
+            }
+          }
+        },
+        "flag": {
+          "pose": {},
+          "children": {
+            "flag": {
+              "pose": {
+                "rotation": [{ "name": "x_rot" }, 0, 0],
+                "offset": [0, -20.5, 10.5],
+                "tint": [157, 157, 151]
+              },
+              "cubes": [[-10.0, 0.0, -2.0, 20.0, 40.0, 1.0, 0, 0]]
+            }
+          }
+        }
+      }
+    }
+  },
+  "cyan_wall_banner": {
+    "vars": {
+      "y_rot": [
+        { "when": { "facing": "west" }, "value": -90 },
+        { "when": { "facing": "east" }, "value": 90 },
+        { "when": { "facing": "north" }, "value": 0 },
+        { "when": { "facing": "south" }, "value": 180 }
+      ],
+      "x_rot": -0.45
+    },
+    "layer": "entity_solid",
+    "model": {
+      "texSize": [64, 64],
+      "pose": {
+        "seq": [
+          {
+            "offset": [8, 0, 8]
+          },
+          {
+            "rotation": [0, { "name": "y_rot" }, 0]
+          },
+          {
+            "scale": [0.6666667, -0.6666667, -0.6666667]
+          }
+        ]
+      },
+      "children": {
+        "model": {
+          "pose": {},
+          "children": {
+            "bar": {
+              "pose": {},
+              "cubes": [[-10.0, -20.5, 9.5, 20.0, 2.0, 2.0, 0, 42]]
+            }
+          }
+        },
+        "flag": {
+          "pose": {},
+          "children": {
+            "flag": {
+              "pose": {
+                "rotation": [{ "name": "x_rot" }, 0, 0],
+                "offset": [0, -20.5, 10.5],
+                "tint": [22, 156, 156]
+              },
+              "cubes": [[-10.0, 0.0, -2.0, 20.0, 40.0, 1.0, 0, 0]]
+            }
+          }
+        }
+      }
+    }
+  },
+  "purple_wall_banner": {
+    "vars": {
+      "y_rot": [
+        { "when": { "facing": "west" }, "value": -90 },
+        { "when": { "facing": "east" }, "value": 90 },
+        { "when": { "facing": "north" }, "value": 0 },
+        { "when": { "facing": "south" }, "value": 180 }
+      ],
+      "x_rot": -0.45
+    },
+    "layer": "entity_solid",
+    "model": {
+      "texSize": [64, 64],
+      "pose": {
+        "seq": [
+          {
+            "offset": [8, 0, 8]
+          },
+          {
+            "rotation": [0, { "name": "y_rot" }, 0]
+          },
+          {
+            "scale": [0.6666667, -0.6666667, -0.6666667]
+          }
+        ]
+      },
+      "children": {
+        "model": {
+          "pose": {},
+          "children": {
+            "bar": {
+              "pose": {},
+              "cubes": [[-10.0, -20.5, 9.5, 20.0, 2.0, 2.0, 0, 42]]
+            }
+          }
+        },
+        "flag": {
+          "pose": {},
+          "children": {
+            "flag": {
+              "pose": {
+                "rotation": [{ "name": "x_rot" }, 0, 0],
+                "offset": [0, -20.5, 10.5],
+                "tint": [137, 50, 184]
+              },
+              "cubes": [[-10.0, 0.0, -2.0, 20.0, 40.0, 1.0, 0, 0]]
+            }
+          }
+        }
+      }
+    }
+  },
+  "blue_wall_banner": {
+    "vars": {
+      "y_rot": [
+        { "when": { "facing": "west" }, "value": -90 },
+        { "when": { "facing": "east" }, "value": 90 },
+        { "when": { "facing": "north" }, "value": 0 },
+        { "when": { "facing": "south" }, "value": 180 }
+      ],
+      "x_rot": -0.45
+    },
+    "layer": "entity_solid",
+    "model": {
+      "texSize": [64, 64],
+      "pose": {
+        "seq": [
+          {
+            "offset": [8, 0, 8]
+          },
+          {
+            "rotation": [0, { "name": "y_rot" }, 0]
+          },
+          {
+            "scale": [0.6666667, -0.6666667, -0.6666667]
+          }
+        ]
+      },
+      "children": {
+        "model": {
+          "pose": {},
+          "children": {
+            "bar": {
+              "pose": {},
+              "cubes": [[-10.0, -20.5, 9.5, 20.0, 2.0, 2.0, 0, 42]]
+            }
+          }
+        },
+        "flag": {
+          "pose": {},
+          "children": {
+            "flag": {
+              "pose": {
+                "rotation": [{ "name": "x_rot" }, 0, 0],
+                "offset": [0, -20.5, 10.5],
+                "tint": [60, 68, 170]
+              },
+              "cubes": [[-10.0, 0.0, -2.0, 20.0, 40.0, 1.0, 0, 0]]
+            }
+          }
+        }
+      }
+    }
+  },
+  "brown_wall_banner": {
+    "vars": {
+      "y_rot": [
+        { "when": { "facing": "west" }, "value": -90 },
+        { "when": { "facing": "east" }, "value": 90 },
+        { "when": { "facing": "north" }, "value": 0 },
+        { "when": { "facing": "south" }, "value": 180 }
+      ],
+      "x_rot": -0.45
+    },
+    "layer": "entity_solid",
+    "model": {
+      "texSize": [64, 64],
+      "pose": {
+        "seq": [
+          {
+            "offset": [8, 0, 8]
+          },
+          {
+            "rotation": [0, { "name": "y_rot" }, 0]
+          },
+          {
+            "scale": [0.6666667, -0.6666667, -0.6666667]
+          }
+        ]
+      },
+      "children": {
+        "model": {
+          "pose": {},
+          "children": {
+            "bar": {
+              "pose": {},
+              "cubes": [[-10.0, -20.5, 9.5, 20.0, 2.0, 2.0, 0, 42]]
+            }
+          }
+        },
+        "flag": {
+          "pose": {},
+          "children": {
+            "flag": {
+              "pose": {
+                "rotation": [{ "name": "x_rot" }, 0, 0],
+                "offset": [0, -20.5, 10.5],
+                "tint": [131, 84, 50]
+              },
+              "cubes": [[-10.0, 0.0, -2.0, 20.0, 40.0, 1.0, 0, 0]]
+            }
+          }
+        }
+      }
+    }
+  },
+  "green_wall_banner": {
+    "vars": {
+      "y_rot": [
+        { "when": { "facing": "west" }, "value": -90 },
+        { "when": { "facing": "east" }, "value": 90 },
+        { "when": { "facing": "north" }, "value": 0 },
+        { "when": { "facing": "south" }, "value": 180 }
+      ],
+      "x_rot": -0.45
+    },
+    "layer": "entity_solid",
+    "model": {
+      "texSize": [64, 64],
+      "pose": {
+        "seq": [
+          {
+            "offset": [8, 0, 8]
+          },
+          {
+            "rotation": [0, { "name": "y_rot" }, 0]
+          },
+          {
+            "scale": [0.6666667, -0.6666667, -0.6666667]
+          }
+        ]
+      },
+      "children": {
+        "model": {
+          "pose": {},
+          "children": {
+            "bar": {
+              "pose": {},
+              "cubes": [[-10.0, -20.5, 9.5, 20.0, 2.0, 2.0, 0, 42]]
+            }
+          }
+        },
+        "flag": {
+          "pose": {},
+          "children": {
+            "flag": {
+              "pose": {
+                "rotation": [{ "name": "x_rot" }, 0, 0],
+                "offset": [0, -20.5, 10.5],
+                "tint": [94, 124, 22]
+              },
+              "cubes": [[-10.0, 0.0, -2.0, 20.0, 40.0, 1.0, 0, 0]]
+            }
+          }
+        }
+      }
+    }
+  },
+  "red_wall_banner": {
+    "vars": {
+      "y_rot": [
+        { "when": { "facing": "west" }, "value": -90 },
+        { "when": { "facing": "east" }, "value": 90 },
+        { "when": { "facing": "north" }, "value": 0 },
+        { "when": { "facing": "south" }, "value": 180 }
+      ],
+      "x_rot": -0.45
+    },
+    "layer": "entity_solid",
+    "model": {
+      "texSize": [64, 64],
+      "pose": {
+        "seq": [
+          {
+            "offset": [8, 0, 8]
+          },
+          {
+            "rotation": [0, { "name": "y_rot" }, 0]
+          },
+          {
+            "scale": [0.6666667, -0.6666667, -0.6666667]
+          }
+        ]
+      },
+      "children": {
+        "model": {
+          "pose": {},
+          "children": {
+            "bar": {
+              "pose": {},
+              "cubes": [[-10.0, -20.5, 9.5, 20.0, 2.0, 2.0, 0, 42]]
+            }
+          }
+        },
+        "flag": {
+          "pose": {},
+          "children": {
+            "flag": {
+              "pose": {
+                "rotation": [{ "name": "x_rot" }, 0, 0],
+                "offset": [0, -20.5, 10.5],
+                "tint": [176, 46, 38]
+              },
+              "cubes": [[-10.0, 0.0, -2.0, 20.0, 40.0, 1.0, 0, 0]]
+            }
+          }
+        }
+      }
+    }
+  },
+  "black_wall_banner": {
+    "vars": {
+      "y_rot": [
+        { "when": { "facing": "west" }, "value": -90 },
+        { "when": { "facing": "east" }, "value": 90 },
+        { "when": { "facing": "north" }, "value": 0 },
+        { "when": { "facing": "south" }, "value": 180 }
+      ],
+      "x_rot": -0.45
+    },
+    "layer": "entity_solid",
+    "model": {
+      "texSize": [64, 64],
+      "pose": {
+        "seq": [
+          {
+            "offset": [8, 0, 8]
+          },
+          {
+            "rotation": [0, { "name": "y_rot" }, 0]
+          },
+          {
+            "scale": [0.6666667, -0.6666667, -0.6666667]
+          }
+        ]
+      },
+      "children": {
+        "model": {
+          "pose": {},
+          "children": {
+            "bar": {
+              "pose": {},
+              "cubes": [[-10.0, -20.5, 9.5, 20.0, 2.0, 2.0, 0, 42]]
+            }
+          }
+        },
+        "flag": {
+          "pose": {},
+          "children": {
+            "flag": {
+              "pose": {
+                "rotation": [{ "name": "x_rot" }, 0, 0],
+                "offset": [0, -20.5, 10.5],
+                "tint": [29, 29, 33]
+              },
+              "cubes": [[-10.0, 0.0, -2.0, 20.0, 40.0, 1.0, 0, 0]]
+            }
+          }
         }
       }
     }
