@@ -2927,5 +2927,166 @@
         }
       }
     }
+  },
+  "bell": {
+    "mode": "model",
+    "vars": {
+      "x_rot": 0,
+      "z_rot": 0
+    },
+    "layer": "entity_solid",
+    "model": {
+      "texSize": [32, 32],
+      "children": {
+        "bell_body": {
+          "pose": {
+            "rotation": [{ "name": "x_rot" }, 0, { "name": "z_rot" }],
+            "offset": [8.0, 12.0, 8.0]
+          },
+          "cubes": [[-3.0, -6.0, -3.0, 6.0, 7.0, 6.0, 0, 0]],
+          "children": {
+            "bell_base": {
+              "pose": [-8, -12, -8],
+              "cubes": [[4.0, 4.0, 4.0, 8.0, 2.0, 8.0, 0, 13]]
+            }
+          }
+        }
+      }
+    }
+  },
+  "decorated_pot": {
+    "vars": {
+      "y_rot": [
+        { "when": { "facing": "west" }, "value": 90 },
+        { "when": { "facing": "east" }, "value": -90 },
+        { "when": { "facing": "north" }, "value": 0 },
+        { "when": { "facing": "south" }, "value": 180 }
+      ]
+    },
+    "layer": "entity_solid",
+    "model": [
+      {
+        "texIndex": 0,
+        "texSize": [32, 32],
+        "pose": {
+          "seq": [
+            {
+              "offset": [8, 0, 8]
+            },
+            {
+              "rotation": [0, { "name": "y_rot" }, 0]
+            },
+            {
+              "offset": [-8, 0, -8]
+            }
+          ]
+        },
+        "children": {
+          "neck": {
+            "pose": {
+              "rotation": [180, 0, 0],
+              "offset": [0, 37, 16]
+            },
+            "cubes": [
+              {
+                "texCoords": [0, 0],
+                "origin": [4.0, 17.0, 4.0],
+                "dim": [8.0, 3.0, 8.0],
+                "grow": [-0.1, -0.1, -0.1]
+              },
+              {
+                "texCoords": [0, 5],
+                "origin": [5.0, 20.0, 5.0],
+                "dim": [6.0, 1.0, 6.0],
+                "grow": [0.2, 0.2, 0.2]
+              }
+            ]
+          },
+          "top": {
+            "pose": [1, 16, 1],
+            "cubes": [[0.0, 0.0, 0.0, 14.0, 0.0, 14.0, -14, 13]]
+          },
+          "bottom": {
+            "pose": [1, 0, 1],
+            "cubes": [[0.0, 0.0, 0.0, 14.0, 0.0, 14.0, -14, 13]]
+          }
+        }
+      },
+      {
+        "texIndex": 1,
+        "texSize": [16, 16],
+        "pose": {
+          "seq": [
+            {
+              "offset": [8, 0, 8]
+            },
+            {
+              "rotation": [0, { "name": "y_rot" }, 0]
+            },
+            {
+              "offset": [-8, 0, -8]
+            }
+          ]
+        },
+        "children": {
+          "back": {
+            "pose": {
+              "rotation": [0, 0, 180],
+              "offset": [15.0, 16.0, 1.0]
+            },
+            "cubes": [
+              {
+                "texCoords": [1, 0],
+                "origin": [0, 0, 0],
+                "dim": [14.0, 16.0, 0.0],
+                "faces": [ "north" ]
+              }
+            ]
+          },
+          "left": {
+            "pose": {
+              "rotation": [0, -90, 180],
+              "offset": [1.0, 16.0, 1.0]
+            },
+            "cubes": [
+              {
+                "texCoords": [1, 0],
+                "origin": [0, 0, 0],
+                "dim": [14.0, 16.0, 0.0],
+                "faces": [ "north" ]
+              }
+            ]
+          },
+          "right": {
+            "pose": {
+              "rotation": [0, 90, 180],
+              "offset": [15.0, 16.0, 15.0]
+            },
+            "cubes": [
+              {
+                "texCoords": [1, 0],
+                "origin": [0, 0, 0],
+                "dim": [14.0, 16.0, 0.0],
+                "faces": [ "north" ]
+              }
+            ]
+          },
+          "front": {
+            "pose": {
+              "rotation": [180, 0, 0],
+              "offset": [1.0, 16.0, 15.0]
+            },
+            "cubes": [
+              {
+                "texCoords": [1, 0],
+                "origin": [0, 0, 0],
+                "dim": [14.0, 16.0, 0.0],
+                "faces": [ "north" ]
+              }
+            ]
+          }
+        }
+      }
+    ]
   }
 }
